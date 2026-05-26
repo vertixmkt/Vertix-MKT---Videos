@@ -1,3689 +1,1470 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vertix - Marketing digital que transforma anúncios em vendas reais. Tráfego pago, rastreamento inteligente e páginas otimizadas para maximizar seu retorno.">
-  <title>Vertix | Marketing Digital de Performance</title>
-
-  <!-- Fonts -->
+  <title>Vertix | Video Ads That Convert</title>
+  <meta name="description" content="Vertix creates performance video ads for brands that need stronger hooks, faster creative testing, and more sales from paid traffic.">
+  <meta name="keywords" content="video ads that convert, performance creative agency, UGC ads, AI avatar ads, paid social creative, direct response video editing">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#080808">
+  <link rel="canonical" href="https://www.vertixmkt.com/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vertix">
+  <meta property="og:title" content="Vertix | Video Ads That Convert">
+  <meta property="og:description" content="Performance video ads for Meta, TikTok, and YouTube Shorts. Hook-first creative built to convert cold traffic into customers.">
+  <meta property="og:url" content="https://www.vertixmkt.com/">
+  <meta property="og:image" content="https://www.vertixmkt.com/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vertix | Video Ads That Convert">
+  <meta name="twitter:description" content="Performance video ads for Meta, TikTok, and YouTube Shorts. Hook-first creative built to convert cold traffic into customers.">
+  <meta name="twitter:image" content="https://www.vertixmkt.com/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    /* ============================================
-       DESIGN TOKENS — Luminous Design System
-       ============================================ */
     :root {
-      /* Cores base */
-      --color-bg:        #050505;
-      --color-surface:   #0A0A0A;
-      --color-white:     #FFFFFF;
-
-      /* Laranja / Âmbar (accent principal) */
-      --color-orange-400: #fb923c;
-      --color-orange-500: #f97316;
-      --color-orange-600: #ea580c;
-      --color-amber-500:  #f59e0b;
-      --color-yellow-200: #fef08a;
-
-      /* Texto */
-      --color-text-primary:   #FFFFFF;
-      --color-text-secondary: #d4d4d4; /* neutral-300 */
-      --color-text-muted:     #a3a3a3; /* neutral-400 */
-      --color-text-faint:     #737373; /* neutral-500 */
-
-      /* Overlays brancos */
-      --overlay-2:  rgba(255,255,255,0.02);
-      --overlay-4:  rgba(255,255,255,0.04);
-      --overlay-5:  rgba(255,255,255,0.05);
-      --overlay-10: rgba(255,255,255,0.10);
-      --overlay-20: rgba(255,255,255,0.20);
-
-      /* Tipografia */
-      --font-display: 'Bricolage Grotesque', sans-serif;
-      --font-body:    'Inter', sans-serif;
-
-      /* Espaçamento */
-      --space-1: 0.25rem;  /* 4px  */
-      --space-2: 0.5rem;   /* 8px  */
-      --space-3: 0.75rem;  /* 12px */
-      --space-4: 1rem;     /* 16px */
-      --space-5: 1.25rem;  /* 20px */
-      --space-6: 1.5rem;   /* 24px */
-      --space-8: 2rem;     /* 32px */
-      --space-10: 2.5rem;  /* 40px */
-      --space-12: 3rem;    /* 48px */
-      --space-16: 4rem;    /* 64px */
-      --space-20: 5rem;    /* 80px */
-      --space-24: 6rem;    /* 96px */
-
-      /* Bordas */
-      --radius-sm:   0.25rem;
-      --radius-md:   0.5rem;
-      --radius-lg:   0.75rem;
-      --radius-xl:   1rem;
-      --radius-2xl:  1.5rem;
-      --radius-full: 9999px;
-
-      /* Container */
-      --container-max:     1280px;
-      --container-padding: 1.5rem;
-    }
-
-    /* ============================================
-       RESET & BASE
-       ============================================ */
-    *, *::before, *::after {
-      margin: 0; padding: 0; box-sizing: border-box;
-    }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-    body {
-      font-family: var(--font-body);
-      font-size: 1rem;
-      line-height: 1.6;
-      color: var(--color-text-primary);
-      background-color: var(--color-bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      /* seleção laranja */
-      selection: background-color rgba(249,115,22,0.3);
-    }
-    ::selection { background: rgba(249,115,22,0.3); }
-    img { max-width: 100%; height: auto; display: block; }
-    a { text-decoration: none; color: inherit; }
-    button { cursor: pointer; border: none; background: none; font-family: inherit; }
-
-    :focus-visible {
-      outline: 2px solid var(--color-orange-400);
-      outline-offset: 3px;
-      border-radius: var(--radius-sm);
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-      }
-      html { scroll-behavior: auto; }
-    }
-
-    /* ============================================
-       UTILIDADES
-       ============================================ */
-    .container {
-      width: 100%;
-      max-width: var(--container-max);
-      margin: 0 auto;
-      padding-left: var(--container-padding);
-      padding-right: var(--container-padding);
-    }
-    .sr-only {
-      position: absolute; width: 1px; height: 1px;
-      padding: 0; margin: -1px; overflow: hidden;
-      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-    }
-
-    /* ============================================
-       BOTÕES — Luminous style
-       ============================================ */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: var(--space-2);
-      font-family: var(--font-body);
-      font-weight: 500;
-      line-height: 1.5;
-      border-radius: var(--radius-full);
-      transition: all 300ms ease;
-      min-height: 48px;
-      cursor: pointer;
-      border: none;
-      white-space: nowrap;
-    }
-
-    /* Primário: gradiente laranja */
-    .btn-primary {
-      padding: 0.75rem 2rem;
-      font-size: 1.125rem;
-      background: linear-gradient(to top, var(--color-yellow-200), var(--color-orange-400), var(--color-orange-500));
-      color: #2c1306;
-      box-shadow: 0 0 40px -5px rgba(249,115,22,0.6);
-      ring: 1px solid rgba(255,255,255,0.4);
-      outline: 1px solid rgba(255,255,255,0.3);
-    }
-    .btn-primary:hover {
-      transform: scale(1.05);
-      box-shadow: 0 0 60px -5px rgba(249,115,22,0.8);
-    }
-    .btn-primary:active { transform: scale(1.01); }
-
-    /* Secundário: branco/transparente */
-    .btn-secondary {
-      padding: 0.75rem 2rem;
-      font-size: 1.125rem;
-      background: var(--color-white);
-      color: #000;
-    }
-    .btn-secondary:hover { background: #e5e5e5; }
-
-    /* Ghost: borda sutil */
-    .btn-ghost {
-      padding: 0.75rem 2rem;
-      font-size: 1rem;
-      background: transparent;
-      color: var(--color-text-muted);
-      border: 1px solid var(--overlay-10);
-    }
-    .btn-ghost:hover {
-      background: var(--overlay-5);
-      color: var(--color-white);
-      border-color: var(--overlay-20);
-    }
-
-    /* ============================================
-       HEADER / NAV
-       ============================================ */
-    .header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      padding: var(--space-4) 0;
-      transition: background 250ms ease, backdrop-filter 250ms ease;
-    }
-    .header.scrolled {
-      background: rgba(5,5,5,0.85);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--overlay-5);
-    }
-    .header .container {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    /* Logo */
-    .logo {
-      display: inline-flex;
-      align-items: center;
-    }
-    .logo img {
-      display: block;
-      width: 160px;
-      height: 38px;
-      object-fit: cover;
-      object-position: center 50%;
-    }
-
-    .nav-cta { display: none; }
-    @media (min-width: 768px) { .nav-cta { display: inline-flex; } }
-
-    /* ============================================
-       BACKGROUNDS ESPECIAIS
-       ============================================ */
-
-    /* Estrelas */
-    .stars {
-      background-image:
-        radial-gradient(1px 1px at 20px 30px, #fff, rgba(0,0,0,0)),
-        radial-gradient(1px 1px at 40px 70px, #ffffff, rgba(0,0,0,0)),
-        radial-gradient(1px 1px at 50px 160px, #ffffff, rgba(0,0,0,0)),
-        radial-gradient(1.5px 1.5px at 90px 40px, #ffffff, rgba(0,0,0,0)),
-        radial-gradient(1px 1px at 130px 80px, #ffffff, rgba(0,0,0,0)),
-        radial-gradient(1px 1px at 170px 50px, #fff, rgba(0,0,0,0)),
-        radial-gradient(1px 1px at 60px 120px, #fff, rgba(0,0,0,0)),
-        radial-gradient(1px 1px at 180px 140px, #fff, rgba(0,0,0,0));
-      background-size: 200px 200px;
-      opacity: 0.15;
-    }
-
-    /* Grid */
-    .grid-bg {
-      background-image:
-        linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
-      background-size: 40px 40px;
-    }
-
-    /* ============================================
-       SEÇÃO 1: HERO — Scroll Scrubbing
-       ============================================ */
-
-    /* ============================================
-       SEÇÃO 1: HERO
-       ============================================ */
-    .hero {
-      position: relative;
-      min-height: 100svh; /* svh = safe viewport height, respeita barra do browser mobile */
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      padding-top: 5.5rem;  /* ~88px: espaço para o header fixo (~60px) + folga */
-      padding-bottom: var(--space-12);
-    }
-    @media (min-width: 768px) {
-      .hero {
-        padding-top: calc(var(--space-24) + 2rem);
-        padding-bottom: var(--space-20);
-      }
-    }
-
-    /* Imagem de fundo — com suporte a parallax */
-    .hero-bg-img {
-      position: absolute;
-      top: -20%;        /* margem para o parallax descer */
-      left: 0;
-      width: 100%;
-      height: 140%;     /* altura extra para cobrir o movimento */
-      object-fit: cover;
-      object-position: 70% 30%; /* mobile */
-      z-index: 0;
-      pointer-events: none;
-      will-change: transform;   /* GPU acceleration */
-    }
-    @media (min-width: 768px) {
-      .hero-bg-img {
-        object-position: right center; /* desktop: logo à direita */
-      }
-    }
-    /* Desativa parallax para quem prefere menos movimento */
-    @media (prefers-reduced-motion: reduce) {
-      .hero-bg-img {
-        top: 0;
-        height: 100%;
-        will-change: auto;
-      }
-    }
-
-    /* Overlay duplo: lateral (protege texto) + vertical (fade p/ baixo) */
-    .hero-overlay {
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(to right, rgba(5,5,5,0.90) 0%, rgba(5,5,5,0.65) 45%, rgba(5,5,5,0.15) 75%, transparent 100%),
-        linear-gradient(to bottom, rgba(5,5,5,0.30) 0%, transparent 40%, rgba(5,5,5,0.80) 90%, #050505 100%);
-      z-index: 1;
-    }
-
-    /* Glow laranja top-left */
-    .hero-glow-tl {
-      position: absolute;
-      top: -80px; left: -80px;
-      width: 600px; height: 500px;
-      background: rgba(154,52,18,0.14);
-      border-radius: 50%;
-      filter: blur(120px);
-      pointer-events: none;
-      z-index: 2;
-    }
-
-    .hero .container {
-      position: relative;
-      z-index: 3;
-    }
-
-    .hero-content {
-      max-width: 680px;
-    }
-
-    /* Sombra no texto para legibilidade */
-    .hero-title,
-    .hero-subtitle,
-    .hero-badge,
-    .hero-guarantee {
-      text-shadow: 0 2px 20px rgba(0,0,0,0.5);
-    }
-
-    /* Badge */
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      padding: 0.25rem 0.75rem;
-      background: rgba(249,115,22,0.08);
-      border: 1px solid rgba(249,115,22,0.2);
-      border-radius: var(--radius-full);
-      color: var(--color-orange-400);
-      font-size: 0.75rem;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin-bottom: var(--space-6);
-    }
-    .hero-badge-dot {
-      width: 6px; height: 6px;
-      background: var(--color-orange-400);
-      border-radius: 50%;
-      position: relative;
-    }
-    .hero-badge-dot::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      background: var(--color-orange-400);
-      animation: ping 1.5s cubic-bezier(0,0,0.2,1) infinite;
-    }
-    @keyframes ping {
-      75%, 100% { transform: scale(2.2); opacity: 0; }
-    }
-
-    /* Título */
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(2.5rem, 6vw, 5rem);
-      font-weight: 300;
-      line-height: 1.05;
-      letter-spacing: -0.03em;
-      color: var(--color-white);
-      margin-bottom: var(--space-6);
-    }
-    .hero-title .highlight {
-      background: linear-gradient(to right, var(--color-white), var(--color-yellow-200), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    /* Subtítulo */
-    .hero-subtitle {
-      font-size: clamp(1rem, 2vw, 1.25rem);
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      max-width: 580px;
-      margin-bottom: var(--space-10);
-    }
-
-    /* CTAs */
-    .hero-ctas {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-3);
-      margin-bottom: var(--space-4);
-    }
-    @media (min-width: 480px) {
-      .hero-ctas {
-        flex-direction: row;
-        align-items: center;
-      }
-    }
-
-    /* Nota garantia */
-    .hero-guarantee {
-      display: flex;
-      align-items: center;
-      gap: var(--space-2);
-      color: var(--color-text-faint);
-      font-size: 0.875rem;
-      margin-bottom: var(--space-12);
-    }
-    .hero-guarantee svg { color: var(--color-orange-400); flex-shrink: 0; }
-
-    /* Trust Bar */
-    .hero-trust {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: var(--space-2);
-      padding-top: var(--space-5);
-      border-top: 1px solid var(--overlay-5);
-    }
-    @media (min-width: 640px) {
-      .hero-trust {
-        display: flex;
-        gap: var(--space-8);
-      }
-    }
-
-    /* Mobile: ícone + texto em coluna */
-    .trust-item {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: var(--space-2);
-    }
-    @media (min-width: 640px) {
-      .trust-item {
-        flex-direction: row;
-        align-items: center;
-        gap: var(--space-3);
-      }
-    }
-
-    .trust-icon {
-      width: 32px; height: 32px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(249,115,22,0.08);
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-md);
-      color: var(--color-orange-400);
-      flex-shrink: 0;
-      font-family: var(--font-display);
-      font-size: 0.75rem;
-      font-weight: 700;
-    }
-    @media (min-width: 640px) {
-      .trust-icon { width: 40px; height: 40px; border-radius: var(--radius-lg); font-size: 1rem; }
-    }
-
-    .trust-value {
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--color-white);
-      line-height: 1.2;
-    }
-    @media (min-width: 640px) {
-      .trust-value { font-size: 1.125rem; }
-    }
-
-    .trust-label {
-      font-size: 0.6rem;
-      color: var(--color-text-faint);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      line-height: 1.3;
-    }
-    @media (min-width: 640px) {
-      .trust-label { font-size: 0.7rem; letter-spacing: 0.06em; }
-    }
-
-    /* ============================================
-       ANIMAÇÕES — Luminous (com blur)
-       ============================================ */
-
-    /* Fade-in puro — para a headline (só opacidade, calmo e autoritário) */
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to   { opacity: 1; }
-    }
-
-    /* Fade-in-up com blur — para os demais elementos */
-    @keyframes fadeInUpBlur {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-        filter: blur(8px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-        filter: blur(0);
-      }
-    }
-
-    /* Classe padrão (fade-up com blur) */
-    .animate {
-      opacity: 0;
-      transform: translateY(20px);
-      filter: blur(8px);
-    }
-    .animate.visible {
-      animation: fadeInUpBlur 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
-    }
-    .animate[data-delay="1"].visible { animation-delay: 0.15s; }
-    .animate[data-delay="2"].visible { animation-delay: 0.3s; }
-    .animate[data-delay="3"].visible { animation-delay: 0.5s; }
-    .animate[data-delay="4"].visible { animation-delay: 0.7s; }
-    .animate[data-delay="5"].visible { animation-delay: 0.9s; }
-
-    /* Fade-in puro — aplicado na headline */
-    .animate-fade {
-      opacity: 0;
-    }
-    .animate-fade.visible {
-      animation: fadeIn 2.2s cubic-bezier(0.4, 0, 0.2, 1) 0.1s forwards;
-    }
-
-    /* ============================================
-       SEÇÃO 2: PROBLEMAS / DOR
-       ============================================ */
-    .problems {
-      background: var(--color-surface);
-      padding: var(--space-20) 0;
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Glow sutil centralizado */
-    .problems::before {
-      content: '';
-      position: absolute;
-      top: -80px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 600px;
-      height: 300px;
-      background: rgba(249, 115, 22, 0.06);
-      border-radius: 50%;
-      filter: blur(80px);
-      pointer-events: none;
-    }
-
-    .problems .container {
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Cabeçalho da seção */
-    .section-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      padding: 0.2rem 0.75rem;
-      background: rgba(249, 115, 22, 0.08);
-      border: 1px solid rgba(249, 115, 22, 0.18);
-      border-radius: var(--radius-full);
-      color: var(--color-orange-400);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: var(--space-5);
-    }
-
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.75rem, 4vw, 3rem);
-      font-weight: 300;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      color: var(--color-white);
-      margin-bottom: var(--space-4);
-    }
-
-    .section-title .highlight {
-      background: linear-gradient(to right, var(--color-white), var(--color-yellow-200), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .section-subtitle {
-      font-size: 1rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      max-width: 520px;
-      margin-bottom: var(--space-12);
-    }
-
-    /* Grid de cards */
-    .problems-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-4);
-      margin-bottom: var(--space-12);
-    }
-
-    @media (min-width: 640px) {
-      .problems-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (min-width: 1024px) {
-      .problems-grid { grid-template-columns: repeat(4, 1fr); }
-    }
-
-    /* Card de dor */
-    .pain-card {
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-10);
-      border-radius: var(--radius-xl);
-      padding: var(--space-6);
-      transition: background 300ms ease, border-color 300ms ease;
-    }
-
-    .pain-card:hover {
-      background: var(--overlay-4);
-      border-color: var(--overlay-20);
-    }
-
-    .pain-card-icon {
-      width: 44px;
-      height: 44px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(249, 115, 22, 0.08);
-      border: 1px solid rgba(249, 115, 22, 0.15);
-      border-radius: var(--radius-lg);
-      color: var(--color-orange-400);
-      margin-bottom: var(--space-4);
-      flex-shrink: 0;
-    }
-
-    .pain-card-title {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--color-white);
-      line-height: 1.4;
-      margin-bottom: var(--space-3);
-    }
-
-    .pain-card-desc {
-      font-size: 0.875rem;
-      color: var(--color-text-muted);
-      line-height: 1.65;
-    }
-
-    /* Nota de encerramento */
-    .problems-closing {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-4);
-      padding: var(--space-6);
-      background: rgba(249, 115, 22, 0.05);
-      border: 1px solid rgba(249, 115, 22, 0.12);
-      border-radius: var(--radius-xl);
-      max-width: 680px;
-    }
-
-    .problems-closing-icon {
-      width: 40px;
-      height: 40px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(249, 115, 22, 0.1);
-      border-radius: var(--radius-lg);
-      color: var(--color-orange-400);
-      flex-shrink: 0;
-    }
-
-    .problems-closing-text {
-      font-size: 0.9375rem;
-      color: var(--color-text-secondary);
-      line-height: 1.6;
-    }
-
-    .problems-closing-text strong {
-      color: var(--color-white);
-      font-weight: 500;
-    }
-
-    /* ============================================
-       SEÇÃO 3: AGITAÇÃO / CONSEQUÊNCIAS
-       ============================================ */
-    .agitation {
-      background: var(--color-bg);
-      padding: var(--space-20) 0;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .agitation::before {
-      content: '';
-      position: absolute;
-      bottom: -60px;
-      right: -100px;
-      width: 500px;
-      height: 400px;
-      background: rgba(249, 115, 22, 0.05);
-      border-radius: 50%;
-      filter: blur(100px);
-      pointer-events: none;
-    }
-
-    .agitation .container {
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Layout split */
-    .agitation-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-12);
-      align-items: start;
-    }
-
-    @media (min-width: 1024px) {
-      .agitation-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: var(--space-16);
-        align-items: center;
-      }
-    }
-
-    /* Lado esquerdo — declaração */
-    .agitation-statement {
-      position: relative;
-    }
-
-    .agitation-quote {
-      font-family: var(--font-display);
-      font-size: clamp(1.5rem, 3.5vw, 2.5rem);
-      font-weight: 300;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--color-white);
-      margin-bottom: var(--space-6);
-    }
-
-    .agitation-quote .highlight {
-      background: linear-gradient(to right, var(--color-white), var(--color-yellow-200), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .agitation-desc {
-      font-size: 0.9375rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      max-width: 460px;
-    }
-
-    /* Separador laranja vertical */
-    .agitation-divider {
-      display: none;
-    }
-
-    @media (min-width: 1024px) {
-      .agitation-divider {
-        display: block;
-        position: absolute;
-        left: 50%;
-        top: 5%;
-        height: 90%;
-        width: 1px;
-        background: linear-gradient(to bottom, transparent, rgba(249,115,22,0.2), transparent);
-      }
-    }
-
-    /* Lado direito — custos invisíveis */
-    .agitation-costs {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-6);
-    }
-
-    .cost-item {
-      display: flex;
-      gap: var(--space-5);
-      align-items: flex-start;
-    }
-
-    .cost-number {
-      font-family: var(--font-display);
-      font-size: 2.5rem;
-      font-weight: 300;
-      line-height: 1;
-      color: var(--color-orange-400);
-      opacity: 0.5;
-      min-width: 2.5rem;
-      letter-spacing: -0.04em;
-    }
-
-    .cost-content {}
-
-    .cost-title {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--color-white);
-      line-height: 1.4;
-      margin-bottom: var(--space-2);
-    }
-
-    .cost-desc {
-      font-size: 0.875rem;
-      color: var(--color-text-muted);
-      line-height: 1.65;
-    }
-
-    .cost-item + .cost-item {
-      padding-top: var(--space-6);
-      border-top: 1px solid var(--overlay-5);
-    }
-
-    /* Faixa de virada — bridge para solução */
-    .agitation-bridge {
-      margin-top: var(--space-16);
-      padding: var(--space-8);
-      background: linear-gradient(135deg, rgba(249,115,22,0.06), rgba(249,115,22,0.02));
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-2xl);
-    }
-
-    .agitation-bridge-text {
-      font-family: var(--font-display);
-      font-size: clamp(1rem, 2vw, 1.25rem);
-      font-weight: 300;
-      color: var(--color-white);
-      line-height: 1.5;
-    }
-
-    .agitation-bridge-text span {
-      color: var(--color-orange-400);
-    }
-
-    /* ============================================
-       SEÇÃO 4: SOLUÇÃO / APRESENTAÇÃO VERTIX
-       ============================================ */
-    .solution {
-      background: var(--color-surface);
-      padding: var(--space-20) 0;
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Glow central sutil */
-    .solution::before {
-      content: '';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 700px;
-      height: 400px;
-      background: rgba(249, 115, 22, 0.05);
-      border-radius: 50%;
-      filter: blur(120px);
-      pointer-events: none;
-    }
-
-    .solution .container {
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Cabeçalho centrado */
-    .solution-header {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto var(--space-16);
-    }
-
-    .solution-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.75rem, 4vw, 3rem);
-      font-weight: 300;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      color: var(--color-white);
-      margin-bottom: var(--space-5);
-    }
-
-    .solution-title .highlight {
-      background: linear-gradient(to right, var(--color-white), var(--color-yellow-200), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .solution-subtitle {
-      font-size: 1rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-    }
-
-    /* Grid dos 4 pilares */
-    .solution-pillars {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-4);
-      margin-bottom: var(--space-12);
-    }
-
-    @media (min-width: 640px) {
-      .solution-pillars { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (min-width: 1024px) {
-      .solution-pillars { grid-template-columns: repeat(4, 1fr); }
-    }
-
-    .pillar-card {
-      position: relative;
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-10);
-      border-radius: var(--radius-xl);
-      padding: var(--space-6);
-      transition: background 300ms ease, border-color 300ms ease, transform 300ms ease;
-      overflow: hidden;
-    }
-
-    .pillar-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(to right, transparent, rgba(249,115,22,0.4), transparent);
-      opacity: 0;
-      transition: opacity 300ms ease;
-    }
-
-    .pillar-card:hover {
-      background: var(--overlay-4);
-      border-color: rgba(249,115,22,0.2);
-      transform: translateY(-2px);
-    }
-
-    .pillar-card:hover::before {
-      opacity: 1;
-    }
-
-    .pillar-number {
-      font-family: var(--font-display);
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      color: var(--color-orange-400);
-      opacity: 0.6;
-      margin-bottom: var(--space-4);
-      text-transform: uppercase;
-    }
-
-    .pillar-icon {
-      width: 48px; height: 48px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(249, 115, 22, 0.08);
-      border: 1px solid rgba(249, 115, 22, 0.15);
-      border-radius: var(--radius-lg);
-      color: var(--color-orange-400);
-      margin-bottom: var(--space-4);
-    }
-
-    .pillar-title {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--color-white);
-      line-height: 1.35;
-      margin-bottom: var(--space-3);
-    }
-
-    .pillar-desc {
-      font-size: 0.8125rem;
-      color: var(--color-text-muted);
-      line-height: 1.65;
-    }
-
-    /* Faixa de diferencial — o sistema integrado */
-    .solution-system {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-6);
-      padding: var(--space-8);
-      background: linear-gradient(135deg, rgba(249,115,22,0.06) 0%, rgba(249,115,22,0.02) 100%);
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-2xl);
-      align-items: center;
-    }
-
-    @media (min-width: 768px) {
-      .solution-system {
-        grid-template-columns: 1fr auto 1fr;
-        gap: var(--space-8);
-      }
-    }
-
-    .solution-system-text {}
-
-    .solution-system-label {
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-orange-400);
-      margin-bottom: var(--space-3);
-    }
-
-    .solution-system-headline {
-      font-family: var(--font-display);
-      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-      font-weight: 300;
-      color: var(--color-white);
-      line-height: 1.35;
-      letter-spacing: -0.01em;
-    }
-
-    .solution-system-headline strong {
-      font-weight: 500;
-      background: linear-gradient(to right, var(--color-yellow-200), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .solution-system-divider {
-      display: none;
-    }
-
-    @media (min-width: 768px) {
-      .solution-system-divider {
-        display: block;
-        width: 1px;
-        height: 80px;
-        background: linear-gradient(to bottom, transparent, rgba(249,115,22,0.25), transparent);
-        justify-self: center;
-      }
-    }
-
-    .solution-system-desc {
-      font-size: 0.9rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-    }
-
-    .solution-system-desc strong {
-      color: var(--color-text-secondary);
-      font-weight: 500;
-    }
-
-    /* ============================================
-       SEÇÃO 5: SERVIÇOS DETALHADOS
-       ============================================ */
-    .services {
-      background: var(--color-bg);
-      padding: var(--space-20) 0;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .services::before {
-      content: '';
-      position: absolute;
-      top: -60px;
-      left: -100px;
-      width: 500px;
-      height: 500px;
-      background: rgba(249, 115, 22, 0.04);
-      border-radius: 50%;
-      filter: blur(100px);
-      pointer-events: none;
-    }
-
-    .services .container {
-      position: relative;
-      z-index: 1;
-    }
-
-    .services-header {
-      max-width: 620px;
-      margin-bottom: var(--space-12);
-    }
-
-    /* Carousel horizontal */
-    .services-scroll-wrapper {
-      position: relative;
-    }
-
-    .services-scroll {
-      display: flex;
-      gap: var(--space-5);
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-      padding-bottom: var(--space-2);
-      /* fade nas bordas */
-      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 3%, black 97%, transparent 100%);
-      mask-image: linear-gradient(to right, transparent 0%, black 3%, black 97%, transparent 100%);
-    }
-    .services-scroll::-webkit-scrollbar { display: none; }
-
-    /* Card de serviço */
-    .service-card {
-      position: relative;
-      flex: 0 0 calc(100% - 1.5rem);
-      scroll-snap-align: start;
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-10);
-      border-radius: var(--radius-2xl);
-      padding: var(--space-8);
-      transition: border-color 300ms ease, background 300ms ease;
-      overflow: hidden;
-    }
-
-    @media (min-width: 640px) {
-      .service-card { flex: 0 0 calc(50% - 1.25rem); }
-    }
-
-    @media (min-width: 1100px) {
-      .service-card { flex: 0 0 calc(33.333% - 1.5rem); }
-    }
-
-    .service-card::after {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(to right, transparent, rgba(249,115,22,0.35), transparent);
-      opacity: 0;
-      transition: opacity 300ms ease;
-    }
-
-    .service-card:hover {
-      border-color: rgba(249,115,22,0.18);
-      background: var(--overlay-4);
-    }
-    .service-card:hover::after { opacity: 1; }
-
-    /* Cabeçalho do card */
-    .service-card-head {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-4);
-      margin-bottom: var(--space-5);
-    }
-
-    .service-card-icon {
-      width: 52px; height: 52px;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(249, 115, 22, 0.08);
-      border: 1px solid rgba(249, 115, 22, 0.15);
-      border-radius: var(--radius-xl);
-      color: var(--color-orange-400);
-    }
-
-    .service-card-meta {}
-
-    .service-card-num {
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-orange-400);
-      opacity: 0.6;
-      margin-bottom: var(--space-1);
-    }
-
-    .service-card-title {
-      font-family: var(--font-display);
-      font-size: 1.125rem;
-      font-weight: 500;
-      color: var(--color-white);
-      line-height: 1.3;
-    }
-
-    .service-card-desc {
-      font-size: 0.875rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      margin-bottom: var(--space-5);
-    }
-
-    /* Divisor */
-    .service-card-divider {
-      height: 1px;
-      background: var(--overlay-5);
-      margin-bottom: var(--space-5);
-    }
-
-    /* Lista de itens */
-    .service-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-3);
-    }
-
-    .service-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-3);
-      font-size: 0.8125rem;
-      color: var(--color-text-secondary);
-      line-height: 1.5;
-    }
-
-    .service-list li::before {
-      content: '';
-      display: block;
-      width: 16px; height: 16px;
-      flex-shrink: 0;
-      margin-top: 1px;
-      background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='8' cy='8' r='7' stroke='%23fb923c' stroke-width='1' opacity='0.4'/%3E%3Cpath d='M5 8l2 2 4-4' stroke='%23fb923c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-size: contain;
-    }
-
-    /* Plataformas (badges inline no card tráfego) */
-    .service-platforms {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-2);
-      margin-bottom: var(--space-5);
-    }
-
-    .service-platform-badge {
-      padding: 0.2rem 0.65rem;
-      background: rgba(249,115,22,0.08);
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-full);
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: var(--color-orange-400);
-      letter-spacing: 0.02em;
-    }
-
-    /* Feature block (rastreamento) */
-    .service-feature {
-      padding: var(--space-4);
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-lg);
-    }
-
-    .service-feature + .service-feature {
-      margin-top: var(--space-3);
-    }
-
-    .service-feature-title {
-      font-size: 0.8125rem;
-      font-weight: 600;
-      color: var(--color-white);
-      margin-bottom: var(--space-2);
-    }
-
-    .service-feature-desc {
-      font-size: 0.8rem;
-      color: var(--color-text-muted);
-      line-height: 1.6;
-    }
-
-    /* Dots de paginação */
-    .services-dots {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: var(--space-2);
-      margin-top: var(--space-6);
-    }
-
-    .services-dot {
-      width: 6px; height: 6px;
-      border-radius: var(--radius-full);
-      background: var(--overlay-20);
-      cursor: pointer;
-      transition: background 250ms ease, width 250ms ease;
-      border: none;
+      --bg: #080808;
+      --bg-elevated: #121212;
+      --panel: rgba(255, 255, 255, 0.045);
+      --panel-strong: rgba(255, 255, 255, 0.08);
+      --line: rgba(255, 255, 255, 0.11);
+      --line-strong: rgba(244, 168, 89, 0.32);
+      --text: #f4f0ea;
+      --muted: rgba(244, 240, 234, 0.72);
+      --soft: rgba(244, 240, 234, 0.44);
+      --accent: #f4a859;
+      --accent-deep: #c86d26;
+      --accent-ice: #f7e1c5;
+      --success: #b5d98a;
+      --shadow: 0 30px 90px rgba(0, 0, 0, 0.34);
+      --radius-xl: 34px;
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --container: 1220px;
+      --font-display: "Bricolage Grotesque", sans-serif;
+      --font-serif: "Instrument Serif", serif;
+      --font-mono: "IBM Plex Mono", monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
       padding: 0;
     }
 
-    .services-dot.active {
-      width: 20px;
-      background: var(--color-orange-400);
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
     }
 
-    /* ============================================
-       SEÇÃO 11: GARANTIA
-       ============================================ */
-    .guarantee {
-      background: var(--color-bg);
-      padding: var(--space-16) 0;
-    }
-    .guarantee-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: var(--space-6);
-      background: linear-gradient(135deg, rgba(249,115,22,0.08) 0%, rgba(249,115,22,0.03) 100%);
-      border: 1px solid rgba(249,115,22,0.25);
-      border-radius: var(--radius-2xl);
-      padding: var(--space-10);
-    }
-    @media (min-width: 768px) {
-      .guarantee-inner { flex-direction: row; align-items: center; gap: var(--space-10); }
-    }
-    .guarantee-icon {
-      width: 72px; height: 72px;
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(249,115,22,0.1);
-      border: 1px solid rgba(249,115,22,0.25);
-      border-radius: var(--radius-2xl);
-      color: var(--color-orange-400);
-      flex-shrink: 0;
-    }
-    .guarantee-title {
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, rgba(244, 168, 89, 0.16), transparent 28%),
+        radial-gradient(circle at 85% 22%, rgba(200, 109, 38, 0.12), transparent 22%),
+        linear-gradient(180deg, #080808 0%, #0f0f0f 48%, #080808 100%);
+      color: var(--text);
       font-family: var(--font-display);
-      font-size: clamp(1.4rem, 3vw, 2rem);
-      font-weight: 300;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--color-white);
-      margin-bottom: var(--space-4);
-    }
-    .guarantee-text {
-      font-size: 0.95rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      margin-bottom: var(--space-5);
-    }
-    .guarantee-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-3);
-    }
-    .guarantee-badge {
-      display: flex;
-      align-items: center;
-      gap: var(--space-2);
-      padding: 0.25rem 0.75rem;
-      background: rgba(249,115,22,0.08);
-      border: 1px solid rgba(249,115,22,0.18);
-      border-radius: var(--radius-full);
-      color: var(--color-orange-400);
-      font-size: 0.75rem;
-      font-weight: 500;
-    }
-
-    /* ============================================
-       SEÇÃO 12: FAQ
-       ============================================ */
-    .faq {
-      background: var(--color-surface);
-      padding: var(--space-20) 0;
-    }
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      max-width: 780px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .faq-item {
-      border-bottom: 1px solid var(--overlay-5);
-    }
-    .faq-item:first-child { border-top: 1px solid var(--overlay-5); }
-    .faq-question {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-4);
-      padding: var(--space-5) 0;
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--color-white);
-      cursor: pointer;
-      list-style: none;
       line-height: 1.5;
-    }
-    .faq-question::-webkit-details-marker { display: none; }
-    .faq-icon { color: var(--color-orange-400); flex-shrink: 0; transition: transform 200ms ease; }
-    details[open] .faq-icon { transform: rotate(180deg); }
-    .faq-answer {
-      font-size: 0.9rem;
-      color: var(--color-text-muted);
-      line-height: 1.75;
-      padding-bottom: var(--space-5);
-      padding-right: var(--space-8);
+      overflow-x: hidden;
     }
 
-    /* ============================================
-       SEÇÃO 13: FORMULÁRIO DE CONTATO
-       ============================================ */
-    .contact {
-      background: var(--color-bg);
-      padding: var(--space-20) 0;
-    }
-    .contact-inner {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-12);
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    @media (min-width: 768px) {
-      .contact-inner {
-        grid-template-columns: 1fr 1.4fr;
-        align-items: start;
-        gap: var(--space-16);
-      }
-    }
-    .contact-info {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: var(--space-6);
-    }
-    .contact-info-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
-      font-weight: 600;
-      line-height: 1.2;
-      color: var(--color-white);
-    }
-    .contact-info-subtitle {
-      font-size: 0.95rem;
-      color: var(--color-text-muted);
-      line-height: 1.65;
-    }
-    .contact-email-link {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      font-size: 0.9rem;
-      color: var(--color-orange-400);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 150ms ease;
-      margin-top: var(--space-2);
-      word-break: break-all;
-    }
-    .contact-email-link:hover { color: var(--color-orange-300); }
-    .contact-form {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-xl);
-      padding: var(--space-8);
-    }
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-4);
-    }
-    @media (min-width: 540px) {
-      .form-row { grid-template-columns: 1fr 1fr; }
-    }
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-2);
-    }
-    .form-group.full { grid-column: 1 / -1; }
-    .form-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--color-text-muted);
-    }
-    .form-required {
-      color: var(--color-orange-400);
-      margin-left: 2px;
-    }
-    .form-input,
-    .form-textarea {
-      background: var(--overlay-3);
-      border: 1px solid var(--overlay-8);
-      border-radius: var(--radius-md);
-      padding: var(--space-3) var(--space-4);
-      font-size: 0.95rem;
-      font-family: var(--font-body);
-      color: var(--color-white);
-      outline: none;
-      transition: border-color 150ms ease, box-shadow 150ms ease;
-      width: 100%;
-      box-sizing: border-box;
-    }
-    .form-input::placeholder,
-    .form-textarea::placeholder { color: var(--color-text-faint); }
-    .form-input:focus,
-    .form-textarea:focus {
-      border-color: rgba(249,115,22,0.5);
-      box-shadow: 0 0 0 3px rgba(249,115,22,0.08);
-    }
-    .form-textarea {
-      resize: vertical;
-      min-height: 110px;
-    }
-    .form-submit {
-      width: 100%;
-      margin-top: var(--space-2);
-    }
-    .form-note {
-      font-size: 0.75rem;
-      color: var(--color-text-faint);
-      text-align: center;
-      margin-top: var(--space-1);
-    }
-    /* Estado de sucesso */
-    .form-success {
-      display: none;
-      text-align: center;
-      padding: var(--space-8);
-      color: var(--color-text-muted);
-    }
-    .form-success-icon {
-      width: 48px; height: 48px;
-      background: rgba(249,115,22,0.12);
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: var(--space-4);
-      color: var(--color-orange-400);
-    }
-
-    /* ============================================
-       SEÇÃO 14: CTA FINAL
-       ============================================ */
-    .cta-final {
-      background: var(--color-bg);
-      padding: var(--space-24) 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .cta-final-inner {
-      position: relative;
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: var(--space-5);
-    }
-    .cta-glow {
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      width: 600px; height: 400px;
-      background: rgba(249,115,22,0.08);
-      border-radius: 50%;
-      filter: blur(100px);
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 84px 84px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 82%);
       pointer-events: none;
+      opacity: 0.24;
       z-index: 0;
     }
-    .cta-final-inner > *:not(.cta-glow) { position: relative; z-index: 1; }
-    .cta-title {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 5vw, 3.5rem);
-      font-weight: 300;
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-      color: var(--color-white);
-    }
-    .cta-subtitle {
-      font-size: clamp(0.95rem, 1.5vw, 1.1rem);
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      max-width: 540px;
-    }
-    .cta-actions {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: var(--space-3);
-      width: 100%;
-    }
-    .btn-xl {
-      padding: 1rem 2.5rem;
-      font-size: 1.05rem;
-      gap: var(--space-3);
-    }
-    @media (max-width: 480px) { .btn-xl { width: 100%; justify-content: center; } }
-    .cta-micro {
-      display: flex;
-      align-items: center;
-      gap: var(--space-2);
-      font-size: 0.8rem;
-      color: var(--color-text-faint);
-    }
-    .cta-micro svg { color: var(--color-orange-400); flex-shrink: 0; }
-    .cta-trust {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: var(--space-3);
-      padding-top: var(--space-4);
-      border-top: 1px solid var(--overlay-5);
-      width: 100%;
-    }
-    .cta-trust-item {
-      display: flex;
-      align-items: center;
-      gap: var(--space-2);
-      font-size: 0.8rem;
-      color: var(--color-text-faint);
-    }
-    .cta-trust-item svg { color: var(--color-orange-400); }
-    .cta-trust-sep { color: var(--overlay-20); }
 
-    /* ============================================
-       FOOTER
-       ============================================ */
-    .footer {
-      background: var(--color-surface);
-      padding: var(--space-8) 0;
-      border-top: 1px solid var(--overlay-5);
-    }
-    .footer-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: var(--space-4);
-      text-align: center;
-    }
-    @media (min-width: 768px) {
-      .footer-inner {
-        flex-direction: row;
-        justify-content: space-between;
-        text-align: left;
-      }
-    }
-    .footer-logo img { height: 29px; width: auto; object-fit: contain; }
-    .footer-copy {
-      font-size: 0.8rem;
-      color: var(--color-text-faint);
-    }
-    .footer-nav {
-      display: flex;
-      gap: var(--space-5);
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-    .footer-nav a {
-      font-size: 0.8rem;
-      color: var(--color-text-faint);
-      transition: color 200ms ease;
-    }
-    .footer-nav a:hover { color: var(--color-orange-400); }
-
-    /* ============================================
-       SEÇÃO 10: PLANOS E PREÇOS
-       ============================================ */
-    .pricing {
-      background: var(--color-surface);
-      padding: var(--space-20) 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .pricing::before {
-      content: '';
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      width: 800px; height: 400px;
-      background: rgba(249,115,22,0.04);
-      border-radius: 50%;
-      filter: blur(100px);
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.08) 0.7px, transparent 0.7px),
+        radial-gradient(circle at 72% 48%, rgba(255, 255, 255, 0.06) 0.7px, transparent 0.7px),
+        radial-gradient(circle at 60% 80%, rgba(255, 255, 255, 0.05) 0.7px, transparent 0.7px);
+      background-size: 160px 160px;
       pointer-events: none;
-    }
-    .pricing .container { position: relative; z-index: 1; }
-
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-5);
-      margin-bottom: var(--space-8);
-      align-items: start;
-    }
-    @media (min-width: 900px) {
-      .pricing-grid {
-        grid-template-columns: repeat(3, 1fr);
-        align-items: stretch;
-      }
+      opacity: 0.28;
+      z-index: 0;
     }
 
-    .plan-card {
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-2xl);
-      padding: var(--space-8);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-6);
-      position: relative;
-      transition: border-color 300ms ease;
-    }
-    .plan-card:hover { border-color: var(--overlay-20); }
-
-    /* Card em destaque */
-    .plan-card--featured {
-      border-color: rgba(249,115,22,0.35);
-      background: linear-gradient(160deg, rgba(249,115,22,0.07) 0%, var(--overlay-2) 60%);
-    }
-    @media (min-width: 900px) {
-      .plan-card--featured { transform: translateY(-8px); }
+    a {
+      color: inherit;
+      text-decoration: none;
     }
 
-    .plan-badge-popular {
-      position: absolute;
-      top: -14px; left: 50%;
-      transform: translateX(-50%);
-      padding: 0.2rem 1rem;
-      background: var(--color-orange-500);
-      color: var(--color-white);
-      border-radius: var(--radius-full);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .plan-name {
+    img,
+    video {
       display: block;
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: var(--color-white);
-      letter-spacing: -0.02em;
-      margin-bottom: var(--space-2);
-    }
-    .plan-desc {
-      font-size: 0.875rem;
-      color: var(--color-text-muted);
-      line-height: 1.6;
+      max-width: 100%;
     }
 
-    .plan-price {
-      display: flex;
-      flex-direction: column;
-      gap: 0.2rem;
-      padding-bottom: var(--space-5);
-      border-bottom: 1px solid var(--overlay-5);
-    }
-    .plan-price-label {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--color-text-faint);
-    }
-    .plan-price-value {
-      font-family: var(--font-display);
-      font-size: clamp(1.75rem, 3vw, 2.2rem);
-      font-weight: 600;
-      letter-spacing: -0.04em;
-      color: var(--color-white);
-      line-height: 1.1;
-    }
-    .plan-price-period {
-      font-size: 1rem;
-      font-weight: 400;
-      color: var(--color-text-muted);
-    }
-    .plan-price-note {
-      font-size: 0.72rem;
-      color: var(--color-text-faint);
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
     }
 
-    .plan-features {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-3);
-      flex: 1;
-    }
-    .plan-feature {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-3);
-      font-size: 0.875rem;
-      color: var(--color-text-secondary);
-      line-height: 1.5;
-    }
-    .plan-feature svg { color: var(--color-orange-400); flex-shrink: 0; margin-top: 2px; }
-    .plan-feature--muted { color: var(--color-text-faint); }
-    .plan-feature--muted svg { color: var(--color-text-faint); }
-
-    .plan-cta { width: 100%; justify-content: center; margin-top: auto; }
-
-    .pricing-note {
-      text-align: center;
-      font-size: 0.875rem;
-      color: var(--color-text-muted);
-    }
-    .pricing-note-link {
-      color: var(--color-orange-400);
-      text-decoration: underline;
-      text-underline-offset: 3px;
+    ::selection {
+      background: rgba(244, 168, 89, 0.28);
+      color: var(--text);
     }
 
-    /* ============================================
-       SEÇÃO 9: AUTORIDADE / CREDENCIAIS
-       ============================================ */
-    .authority {
-      background: var(--color-bg);
-      padding: var(--space-20) 0;
+    .container {
+      width: min(var(--container), calc(100% - 2rem));
+      margin: 0 auto;
       position: relative;
-      overflow: hidden;
-    }
-    .authority::before {
-      content: '';
-      position: absolute;
-      top: 50%; left: -100px;
-      transform: translateY(-50%);
-      width: 500px; height: 500px;
-      background: rgba(249,115,22,0.05);
-      border-radius: 50%;
-      filter: blur(100px);
-      pointer-events: none;
-    }
-    .authority .container { position: relative; z-index: 1; }
-
-    .authority-inner {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-16);
-      align-items: start;
-    }
-    @media (min-width: 900px) {
-      .authority-inner { grid-template-columns: 1fr 1fr; gap: var(--space-20); align-items: center; }
+      z-index: 1;
     }
 
-    .authority-lead {
-      font-size: 1.05rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      margin-bottom: var(--space-8);
+    .section {
+      padding: 0 0 6rem;
     }
 
-    .authority-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
-    }
-    .authority-item {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-3);
-      font-size: 0.95rem;
-      color: var(--color-text-secondary);
-      line-height: 1.6;
-    }
-    .authority-check {
-      width: 22px; height: 22px;
-      border-radius: 50%;
-      background: rgba(249,115,22,0.1);
-      border: 1px solid rgba(249,115,22,0.2);
-      color: var(--color-orange-400);
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    /* Grid de stats 2×2 */
-    .stat-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: var(--space-4);
-      margin-bottom: var(--space-6);
-    }
-    .stat-item {
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-xl);
-      padding: var(--space-5) var(--space-5);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-1);
-    }
-    .stat-value {
-      font-family: var(--font-display);
-      font-size: clamp(1.4rem, 3vw, 1.9rem);
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      background: linear-gradient(to right, var(--color-white), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      line-height: 1.1;
-    }
-    .stat-label {
-      font-size: 0.72rem;
-      color: var(--color-text-faint);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      line-height: 1.4;
-    }
-
-    /* Plataformas */
-    .platforms-block {
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-xl);
-      padding: var(--space-5);
-    }
-    .platforms-label {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--color-text-faint);
-      margin-bottom: var(--space-3);
-    }
-    .platforms-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-2);
-    }
-    .platform-badge {
-      padding: 0.25rem 0.65rem;
-      background: rgba(249,115,22,0.07);
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-full);
-      color: var(--color-orange-400);
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-    }
-
-    /* ============================================
-       SEÇÃO 8: DEPOIMENTOS
-       ============================================ */
-    .testimonials {
-      background: var(--color-surface);
-      padding: var(--space-20) 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .testimonials::before {
-      content: '';
-      position: absolute;
-      top: -80px; left: 50%;
-      transform: translateX(-50%);
-      width: 700px; height: 300px;
-      background: rgba(249,115,22,0.04);
-      border-radius: 50%;
-      filter: blur(80px);
-      pointer-events: none;
-    }
-    .testimonials .container { position: relative; z-index: 1; }
-
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-5);
-      margin-bottom: var(--space-8);
-    }
-    @media (min-width: 640px) {
-      .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (min-width: 1024px) {
-      .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-
-    .testi-card {
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-2xl);
-      padding: var(--space-6);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
-      transition: border-color 300ms ease;
-    }
-    .testi-card:hover { border-color: rgba(249,115,22,0.2); }
-
-    /* Card em destaque — borda laranja */
-    .testi-card--featured {
-      border-color: rgba(249,115,22,0.25);
-      background: linear-gradient(135deg, rgba(249,115,22,0.05) 0%, var(--overlay-2) 100%);
-    }
-
-    .testi-stars {
-      color: var(--color-orange-400);
-      font-size: 0.85rem;
-      letter-spacing: 0.1em;
-    }
-
-    .testi-quote {
-      font-size: 0.95rem;
-      color: var(--color-text-secondary);
-      line-height: 1.7;
-      font-style: normal;
-      flex: 1;
-    }
-    .testi-quote::before { content: '"'; }
-    .testi-quote::after  { content: '"'; }
-
-    .testi-footer {
-      display: flex;
+    .eyebrow {
+      display: inline-flex;
       align-items: center;
-      gap: var(--space-3);
-      padding-top: var(--space-4);
-      border-top: 1px solid var(--overlay-5);
+      gap: 0.8rem;
+      min-height: 2.9rem;
+      padding: 0 1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+        rgba(255, 255, 255, 0.02);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
-    .testi-avatar {
-      width: 40px; height: 40px;
+    .eyebrow-dot {
+      width: 0.68rem;
+      height: 0.68rem;
       border-radius: 50%;
-      background: rgba(249,115,22,0.12);
-      border: 1px solid rgba(249,115,22,0.2);
-      color: var(--color-orange-400);
-      font-size: 0.7rem;
-      font-weight: 700;
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-      letter-spacing: 0.02em;
+      background: var(--success);
+      box-shadow: 0 0 22px rgba(181, 217, 138, 0.7);
+      flex: 0 0 auto;
     }
 
-    .testi-name {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--color-white);
-      line-height: 1.3;
-    }
-    .testi-role {
-      font-size: 0.75rem;
-      color: var(--color-text-faint);
+    .section-head {
+      max-width: 44rem;
+      margin-bottom: 2rem;
     }
 
-    .testi-note {
-      font-size: 0.75rem;
-      color: var(--color-text-faint);
-      text-align: center;
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--soft);
     }
 
-    /* ============================================
-       SEÇÃO 7: RESULTADOS / BENEFÍCIOS
-       ============================================ */
-    .results {
-      background: var(--color-bg);
-      padding: var(--space-20) 0;
+    .section-title {
+      margin-top: 0.95rem;
+      font-size: clamp(2.3rem, 4.9vw, 4.6rem);
+      line-height: 0.96;
+      letter-spacing: -0.065em;
+      text-wrap: balance;
+    }
+
+    .section-copy {
+      margin-top: 1rem;
+      color: var(--muted);
+      font-size: 1.02rem;
+      line-height: 1.78;
+      text-wrap: balance;
+    }
+
+    .glass {
       position: relative;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+        rgba(255, 255, 255, 0.025);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.08),
+        var(--shadow);
       overflow: hidden;
     }
-    .results::before {
-      content: '';
+
+    .glass::before {
+      content: "";
       position: absolute;
-      bottom: -60px; right: -60px;
-      width: 500px; height: 500px;
-      background: rgba(249,115,22,0.05);
-      border-radius: 50%;
-      filter: blur(100px);
+      inset: 1px;
+      border-radius: inherit;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), transparent 32%);
       pointer-events: none;
     }
-    .results .container { position: relative; z-index: 1; }
 
-    /* Grid 3-col → 2-col → 1-col */
-    .results-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-5);
-      margin-bottom: var(--space-12);
-    }
-    @media (min-width: 640px) {
-      .results-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (min-width: 1024px) {
-      .results-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-
-    /* Card de benefício */
-    .result-card {
-      background: var(--overlay-2);
-      border: 1px solid var(--overlay-5);
-      border-radius: var(--radius-2xl);
-      padding: var(--space-6);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-3);
-      transition: border-color 300ms ease, background 300ms ease;
-    }
-    .result-card:hover {
-      background: var(--overlay-4);
-      border-color: rgba(249,115,22,0.18);
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      min-height: 3.75rem;
+      padding: 0 1.35rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 600;
+      transition:
+        transform 180ms ease,
+        border-color 180ms ease,
+        background 180ms ease,
+        box-shadow 180ms ease,
+        color 180ms ease;
+      white-space: nowrap;
+      overflow: hidden;
+      isolation: isolate;
     }
 
-    .result-card-top {
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      color: #1f1207;
+      border-color: rgba(247, 225, 197, 0.4);
+      background:
+        linear-gradient(180deg, #ffd9b0 0%, #f4a859 48%, #e58732 100%);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.45),
+        0 18px 40px rgba(244, 168, 89, 0.26);
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.03);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-ghost {
+      color: var(--muted);
+      border-color: rgba(255, 255, 255, 0.08);
+      background: transparent;
+    }
+
+    .btn-ghost:hover,
+    .btn-secondary:hover {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(8, 8, 8, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .header-shell {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-3);
-      margin-bottom: var(--space-1);
+      gap: 1rem;
+      min-height: 5.9rem;
     }
 
-    .result-icon {
-      width: 40px; height: 40px;
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(249,115,22,0.08);
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-lg);
-      color: var(--color-orange-400);
-      flex-shrink: 0;
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
     }
 
-    .result-metric {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      background: linear-gradient(to right, var(--color-white), var(--color-orange-400));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      white-space: nowrap;
+    .brand img {
+      width: 146px;
+      height: auto;
     }
 
-    .result-title {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--color-text-secondary);
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 1.7rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .nav a {
+      transition: color 180ms ease;
+    }
+
+    .nav a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 5.5rem 0 4.6rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 1.25rem;
+      align-items: stretch;
+    }
+
+    .hero-copy-shell {
+      padding: 1.2rem 0 0.3rem;
+    }
+
+    .hero-title {
+      margin-top: 1.4rem;
+      font-size: clamp(3.3rem, 8vw, 7rem);
+      line-height: 0.9;
+      letter-spacing: -0.085em;
+      text-wrap: balance;
+      max-width: 12ch;
+    }
+
+    .hero-title em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent-ice);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-text {
+      margin-top: 1.3rem;
+      max-width: 35rem;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 2rem;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-top: 2.4rem;
+      max-width: 42rem;
+    }
+
+    .proof-pill {
+      min-height: 4rem;
+      padding: 0.9rem 1rem;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .hero-panel {
+      padding: 1.2rem;
+      min-height: 100%;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .hero-panel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      color: var(--soft);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      line-height: 1.4;
     }
 
-    .result-desc {
-      font-size: 0.9rem;
-      color: var(--color-text-muted);
-      line-height: 1.65;
+    .hero-badge {
+      padding: 0.45rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 168, 89, 0.18);
+      background: rgba(244, 168, 89, 0.08);
+      color: var(--accent-ice);
     }
 
-    /* Faixa de destaque */
-    .results-highlight {
-      background: linear-gradient(135deg, rgba(249,115,22,0.06) 0%, rgba(249,115,22,0.03) 100%);
-      border: 1px solid rgba(249,115,22,0.15);
-      border-radius: var(--radius-2xl);
-      padding: var(--space-8) var(--space-10);
-      text-align: center;
-    }
-    .results-highlight-text {
-      font-size: clamp(1rem, 2vw, 1.2rem);
-      color: var(--color-text-secondary);
-      line-height: 1.7;
-    }
-    .results-highlight-text strong {
-      color: var(--color-white);
-    }
-
-    /* ============================================
-       SEÇÃO 6: COMO FUNCIONA
-       ============================================ */
-    .how-it-works {
-      background: var(--color-surface);
-      padding: var(--space-20) 0;
+    .hero-reel {
       position: relative;
+      display: grid;
+      grid-template-columns: 0.82fr 1.08fr;
+      gap: 0.9rem;
+      align-items: end;
+      min-height: 32rem;
+    }
+
+    .metric-stack {
+      display: grid;
+      gap: 0.9rem;
+      align-self: stretch;
+    }
+
+    .metric-card {
+      padding: 1rem;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02)),
+        rgba(255, 255, 255, 0.02);
+    }
+
+    .metric-card strong {
+      display: block;
+      font-size: 2rem;
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+    }
+
+    .metric-card span {
+      display: block;
+      margin-top: 0.55rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .reel-preview {
+      position: relative;
+      padding: 0.9rem;
+      border-radius: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background:
+        radial-gradient(circle at top, rgba(244, 168, 89, 0.2), transparent 34%),
+        linear-gradient(180deg, rgba(24, 16, 11, 0.92), rgba(10, 10, 10, 0.98));
+      min-height: 100%;
       overflow: hidden;
     }
 
-    .how-it-works::before {
-      content: '';
+    .reel-preview video {
+      width: 100%;
+      height: 100%;
+      min-height: 29rem;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.28);
+      background: #111;
+    }
+
+    .reel-caption {
       position: absolute;
-      bottom: -80px;
-      right: -80px;
-      width: 500px;
-      height: 500px;
-      background: rgba(249, 115, 22, 0.05);
-      border-radius: 50%;
-      filter: blur(100px);
+      left: 1.8rem;
+      right: 1.8rem;
+      bottom: 1.8rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: end;
       pointer-events: none;
     }
 
-    .how-it-works .container {
-      position: relative;
-      z-index: 1;
+    .reel-caption strong {
+      max-width: 16rem;
+      font-size: 1.5rem;
+      line-height: 1.02;
+      letter-spacing: -0.05em;
+      text-shadow: 0 8px 26px rgba(0, 0, 0, 0.7);
     }
 
-    .how-it-works-header {
-      max-width: 580px;
-      margin-bottom: var(--space-16);
+    .reel-caption span {
+      padding: 0.5rem 0.72rem;
+      border-radius: 999px;
+      background: rgba(8, 8, 8, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-ice);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
     }
 
-    /* Timeline vertical */
-    .steps-list {
+    .strip {
+      padding-bottom: 4rem;
+    }
+
+    .strip-shell {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    .strip-card {
+      padding: 1rem 1.05rem;
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      min-height: 100%;
+    }
+
+    .strip-card strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.92rem;
+      letter-spacing: -0.02em;
+    }
+
+    .strip-card span {
+      display: block;
+      margin-top: 0.45rem;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+
+    .problem-grid,
+    .offer-grid,
+    .process-grid,
+    .faq-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .problem-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .problem-card,
+    .offer-card,
+    .process-card,
+    .faq-card,
+    .package-card {
+      padding: 1.35rem;
+    }
+
+    .problem-card h3,
+    .offer-card h3,
+    .process-card h3,
+    .package-card h3 {
+      margin-top: 0.95rem;
+      font-size: 1.45rem;
+      line-height: 1.04;
+      letter-spacing: -0.05em;
+    }
+
+    .problem-card p,
+    .offer-card p,
+    .process-card p,
+    .faq-card p,
+    .package-card p {
+      margin-top: 0.72rem;
+      color: var(--muted);
+      line-height: 1.74;
+    }
+
+    .card-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.45rem;
+      height: 2.45rem;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 168, 89, 0.18);
+      background: rgba(244, 168, 89, 0.08);
+      color: var(--accent-ice);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.05em;
+    }
+
+    .offer-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    .offer-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .offer-callout {
+      padding: 1.5rem;
       display: flex;
       flex-direction: column;
-      gap: 0;
-      position: relative;
+      justify-content: space-between;
+      min-height: 100%;
+      background:
+        radial-gradient(circle at top left, rgba(244, 168, 89, 0.18), transparent 42%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02)),
+        rgba(255, 255, 255, 0.03);
     }
 
-    /* Linha conectora vertical */
-    .steps-list::before {
-      content: '';
-      position: absolute;
-      left: 19px;
-      top: 20px;
-      bottom: 20px;
-      width: 1px;
-      background: linear-gradient(
-        to bottom,
-        rgba(249,115,22,0.3),
-        rgba(249,115,22,0.15) 50%,
-        transparent
-      );
+    .callout-quote {
+      font-size: clamp(1.8rem, 3vw, 3rem);
+      line-height: 0.98;
+      letter-spacing: -0.06em;
+      text-wrap: balance;
     }
 
-    @media (min-width: 768px) {
-      .steps-list::before { left: 23px; }
+    .callout-quote em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--accent-ice);
+      font-weight: 400;
     }
 
-    /* Cada passo */
-    .step-item {
+    .callout-list {
       display: grid;
-      grid-template-columns: 40px 1fr;
-      gap: var(--space-5);
-      padding-bottom: var(--space-10);
-      position: relative;
+      gap: 0.75rem;
+      margin-top: 1.6rem;
     }
 
-    @media (min-width: 768px) {
-      .step-item {
-        grid-template-columns: 48px 1fr;
+    .callout-item {
+      display: flex;
+      gap: 0.8rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .callout-item::before {
+      content: "+";
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .showcase-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .showcase-link {
+      color: var(--accent-ice);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .video-card {
+      padding: 1rem;
+    }
+
+    .video-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #111;
+      aspect-ratio: 9 / 16;
+    }
+
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-meta {
+      margin-top: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      color: var(--soft);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .video-card h3 {
+      margin-top: 0.82rem;
+      font-size: 1.34rem;
+      line-height: 1.06;
+      letter-spacing: -0.045em;
+    }
+
+    .video-card p {
+      margin-top: 0.62rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .process-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .package-card {
+      min-height: 100%;
+    }
+
+    .package-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 2rem;
+      padding: 0 0.72rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--accent-ice);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .package-list {
+      display: grid;
+      gap: 0.72rem;
+      margin-top: 1rem;
+    }
+
+    .package-list li {
+      list-style: none;
+      display: flex;
+      gap: 0.65rem;
+      color: var(--muted);
+      line-height: 1.62;
+    }
+
+    .package-list li::before {
+      content: "•";
+      color: var(--accent);
+    }
+
+    .faq-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .faq-card h3 {
+      font-size: 1.18rem;
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+    }
+
+    .cta {
+      padding-bottom: 6.5rem;
+    }
+
+    .cta-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    .cta-main,
+    .cta-side {
+      padding: 1.6rem;
+    }
+
+    .cta-main {
+      background:
+        radial-gradient(circle at top left, rgba(244, 168, 89, 0.18), transparent 40%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+        rgba(255, 255, 255, 0.03);
+    }
+
+    .cta-title {
+      margin-top: 1rem;
+      font-size: clamp(2.2rem, 4.7vw, 4.7rem);
+      line-height: 0.95;
+      letter-spacing: -0.07em;
+      text-wrap: balance;
+      max-width: 12ch;
+    }
+
+    .cta-text {
+      margin-top: 1rem;
+      max-width: 32rem;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 1.8rem;
+    }
+
+    .cta-side h3 {
+      font-size: 1.45rem;
+      line-height: 1.04;
+      letter-spacing: -0.05em;
+    }
+
+    .cta-side p {
+      margin-top: 0.72rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .side-stack {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.2rem;
+    }
+
+    .side-line {
+      padding: 0.92rem 1rem;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+    }
+
+    .side-line strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+
+    .side-line span {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.92rem;
+    }
+
+    .footer {
+      padding: 1.6rem 0 2.2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .footer-shell {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      color: var(--soft);
+      font-size: 0.94rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 500ms ease, transform 500ms ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1120px) {
+      .hero-grid,
+      .offer-layout,
+      .cta-shell,
+      .showcase-grid,
+      .problem-grid,
+      .packages-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .faq-grid {
+        grid-template-columns: 1fr;
       }
     }
 
-    .step-item:last-child {
-      padding-bottom: 0;
+    @media (max-width: 920px) {
+      .nav {
+        display: none;
+      }
+
+      .hero-reel {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .metric-stack {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .strip-shell,
+      .offer-grid,
+      .hero-proof {
+        grid-template-columns: 1fr;
+      }
     }
 
-    /* Número do passo */
-    .step-num {
-      width: 40px; height: 40px;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--color-surface);
-      border: 1px solid rgba(249,115,22,0.3);
-      border-radius: var(--radius-full);
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--color-orange-400);
-      position: relative;
-      z-index: 1;
-      transition: background 300ms ease, border-color 300ms ease;
+    @media (max-width: 720px) {
+      .container {
+        width: min(var(--container), calc(100% - 1rem));
+      }
+
+      .header-shell {
+        min-height: 5.1rem;
+      }
+
+      .brand img {
+        width: 128px;
+      }
+
+      .hero {
+        padding: 4.4rem 0 3.4rem;
+      }
+
+      .proof-pill,
+      .problem-card,
+      .offer-card,
+      .process-card,
+      .faq-card,
+      .package-card,
+      .video-card,
+      .cta-main,
+      .cta-side,
+      .hero-panel {
+        padding: 1.12rem;
+      }
+
+      .metric-stack,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reel-preview video {
+        min-height: 22rem;
+      }
+
+      .reel-caption {
+        left: 1.1rem;
+        right: 1.1rem;
+        bottom: 1.1rem;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-shell {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
 
-    @media (min-width: 768px) {
-      .step-num { width: 48px; height: 48px; font-size: 0.9rem; }
-    }
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
 
-    .step-item:hover .step-num {
-      background: rgba(249,115,22,0.08);
-      border-color: rgba(249,115,22,0.5);
-    }
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+        animation: none !important;
+      }
 
-    /* Conteúdo do passo */
-    .step-content {
-      padding-top: 0.6rem;
-    }
-
-    @media (min-width: 768px) {
-      .step-content { padding-top: 0.75rem; }
-    }
-
-    .step-tag {
-      display: inline-block;
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--color-orange-400);
-      opacity: 0.7;
-      margin-bottom: var(--space-2);
-    }
-
-    .step-title {
-      font-family: var(--font-display);
-      font-size: clamp(1rem, 2.5vw, 1.25rem);
-      font-weight: 500;
-      color: var(--color-white);
-      line-height: 1.35;
-      margin-bottom: var(--space-3);
-    }
-
-    .step-desc {
-      font-size: 0.875rem;
-      color: var(--color-text-muted);
-      line-height: 1.7;
-      max-width: 560px;
-    }
-
-    .step-desc strong {
-      color: var(--color-text-secondary);
-      font-weight: 500;
-    }
-
-    /* Badge de tempo/resultado */
-    .step-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      margin-top: var(--space-3);
-      padding: 0.2rem 0.65rem;
-      background: rgba(249,115,22,0.06);
-      border: 1px solid rgba(249,115,22,0.12);
-      border-radius: var(--radius-full);
-      font-size: 0.72rem;
-      color: var(--color-text-muted);
-    }
-
-    .step-badge::before {
-      content: '';
-      display: block;
-      width: 5px; height: 5px;
-      background: var(--color-orange-400);
-      border-radius: 50%;
-      opacity: 0.6;
-    }
-
-    /* ============================================
-       RESPONSIVO
-       ============================================ */
-    @media (min-width: 768px) {
-      :root { --container-padding: 2rem; }
-    }
-    @media (min-width: 1024px) {
-      :root { --container-padding: 3rem; }
-      .hero { padding-top: 8rem; padding-bottom: 8rem; }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
     }
   </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Vertix",
+      "url": "https://www.vertixmkt.com/",
+      "logo": "https://www.vertixmkt.com/logo.png",
+      "email": "vertixmkt.info@gmail.com",
+      "description": "Vertix creates performance video ads for paid social brands focused on conversion.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Performance Video Ads",
+      "serviceType": [
+        "Video ad editing",
+        "Performance creative",
+        "UGC-style ads",
+        "AI avatar ads",
+        "Short-form paid social creative"
+      ],
+      "provider": {
+        "@type": "Organization",
+        "name": "Vertix",
+        "url": "https://www.vertixmkt.com/"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "url": "https://www.vertixmkt.com/",
+      "description": "Hook-first performance video ads built for Meta, TikTok, and YouTube Shorts."
+    }
+  </script>
 </head>
 <body>
-
-  <!-- ====== HEADER ====== -->
-  <header class="header" role="banner">
+  <header class="site-header" id="top">
     <div class="container">
-      <a href="#" class="logo" aria-label="Vertix - Página inicial">
-        <img src="logo.png" alt="Vertix" width="160" height="38">
-      </a>
-      <a href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener" class="btn btn-primary nav-cta" style="font-size:0.9rem; min-height:40px; padding:0.5rem 1.5rem;">
-        Falar com Especialista
-      </a>
+      <div class="header-shell">
+        <a class="brand" href="#top" aria-label="Vertix home">
+          <img src="logo.png" alt="Vertix">
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#offer">Offer</a>
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn-primary" href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener noreferrer">Request a quote</a>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- ====== SEÇÃO 1: HERO ====== -->
-    <section class="hero" id="hero" aria-labelledby="hero-title">
-
-      <!-- Imagem de fundo -->
-      <img src="hero-bg.png" alt="" class="hero-bg-img" aria-hidden="true">
-
-      <!-- Overlay de legibilidade -->
-      <div class="hero-overlay" aria-hidden="true"></div>
-
-      <!-- Glow laranja top-left -->
-      <div class="hero-glow-tl" aria-hidden="true"></div>
-
+    <section class="hero">
       <div class="container">
-        <div class="hero-content">
-
-
-          <h1 class="hero-title animate-fade" id="hero-title">
-            O que você não enxerga no seu funil é o que está
-            <span class="highlight"> custando mais caro.</span>
-          </h1>
-
-          <p class="hero-subtitle animate" data-delay="2">
-            Tráfego pago, rastreamento inteligente e páginas otimizadas — um sistema completo para você saber exatamente para onde está indo cada real investido.
-          </p>
-
-          <div class="hero-ctas animate" data-delay="3">
-            <a href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener" class="btn btn-primary">
-              Quero Otimizar Meu Funil
-              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <a href="#como-funciona" class="btn btn-ghost">
-              Como funciona
-            </a>
+        <div class="hero-grid">
+          <div class="hero-copy-shell reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Performance creative for U.S. brands
+            </div>
+            <h1 class="hero-title">Video ads built to <em>convert</em> cold traffic into customers.</h1>
+            <p class="hero-text">Vertix creates performance video ads for Meta, TikTok, and YouTube Shorts. Hook-first concepts, direct-response editing, AI avatars, motion design, and test-ready variations designed for brands that need more winning creatives.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener noreferrer">Request a quote</a>
+              <a class="btn btn-secondary" href="https://portfolio.vertixmkt.com" target="_blank" rel="noopener noreferrer">View portfolio</a>
+            </div>
+            <div class="hero-proof" aria-label="Vertix strengths">
+              <div class="proof-pill">Built for paid social, not generic brand videos.</div>
+              <div class="proof-pill">Made for hooks, pacing, proof, and stronger CTA flow.</div>
+              <div class="proof-pill">Designed to generate more testable creatives, faster.</div>
+            </div>
           </div>
 
-          <p class="hero-guarantee animate" data-delay="4">
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            Garantia de 30 dias ou seu dinheiro de volta
-          </p>
-
-          <div class="hero-trust animate" data-delay="5" aria-label="Indicadores de confiança">
-
-            <!-- Item 1: Relógio — experiência -->
-            <div class="trust-item">
-              <div class="trust-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
-                  <path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+          <aside class="glass hero-panel reveal">
+            <div class="hero-panel-top">
+              <span>Selected creative</span>
+              <span class="hero-badge">Meta / TikTok / Shorts</span>
+            </div>
+            <div class="hero-reel">
+              <div class="metric-stack">
+                <div class="metric-card">
+                  <strong>Hook-first</strong>
+                  <span>The first seconds are engineered to stop the scroll and frame the offer fast.</span>
+                </div>
+                <div class="metric-card">
+                  <strong>Test-ready</strong>
+                  <span>Angles, hooks, and cuts built for iteration instead of one-off guesswork.</span>
+                </div>
+                <div class="metric-card">
+                  <strong>Platform-native</strong>
+                  <span>Vertical, fast, direct, and aligned with how paid social actually gets consumed.</span>
+                </div>
               </div>
-              <div>
-                <div class="trust-value">+3 anos</div>
-                <div class="trust-label">de experiência</div>
+              <div class="reel-preview">
+                <video autoplay muted loop playsinline preload="metadata" poster="https://portfolio.vertixmkt.com/posters/portfolio-16.jpg">
+                  <source src="https://portfolio.vertixmkt.com/media/portfolio-16.mp4" type="video/mp4">
+                </video>
+                <div class="reel-caption">
+                  <strong>AI avatar + motion + visual effects + transitions</strong>
+                  <span>Performance edit</span>
+                </div>
               </div>
             </div>
-
-            <!-- Item 2: Cifrão — investimento gerido -->
-            <div class="trust-item">
-              <div class="trust-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <line x1="12" y1="2" x2="12" y2="22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                  <path d="M17 7H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <div>
-                <div class="trust-value">R$ 600 mil+</div>
-                <div class="trust-label">geridos em anúncios</div>
-              </div>
-            </div>
-
-            <!-- Item 3: "30" como ícone — garantia -->
-            <div class="trust-item">
-              <div class="trust-icon" aria-hidden="true" style="font-family: var(--font-display); font-size: 1rem; font-weight: 700; letter-spacing: -0.03em;">
-                30
-              </div>
-              <div>
-                <div class="trust-value">30 dias</div>
-                <div class="trust-label">de garantia total</div>
-              </div>
-            </div>
-
-          </div><!-- /hero-trust -->
-        </div><!-- /hero-content -->
-      </div><!-- /container -->
-    </section><!-- /hero -->
-
-    <!-- ====== SEÇÃO 2: PROBLEMAS / DOR ====== -->
-    <section class="problems" id="problemas" aria-labelledby="problems-title">
-      <div class="container">
-
-        <div class="animate" data-delay="0">
-          <span class="section-eyebrow">O diagnóstico</span>
+          </aside>
         </div>
-
-        <h2 class="section-title animate" data-delay="1" id="problems-title">
-          Você se reconhece em<br>
-          <span class="highlight">alguma dessas situações?</span>
-        </h2>
-
-        <p class="section-subtitle animate" data-delay="2">
-          A maioria dos negócios que investem em marketing digital enfrenta pelo menos um desses problemas — e muitos nem sabem que o problema existe.
-        </p>
-
-        <div class="problems-grid">
-
-          <!-- Card 1 -->
-          <div class="pain-card animate" data-delay="1">
-            <div class="pain-card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <path d="M3 3h18v18H3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" rx="2"/>
-                <path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                <path d="M7 15h2m2 0h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="pain-card-title">Invisto em anúncios mas não sei se está funcionando</h3>
-            <p class="pain-card-desc">Você abre o gerenciador, vê números, mas não consegue dizer com certeza se o dinheiro está voltando — ou para onde está indo.</p>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="pain-card animate" data-delay="2">
-            <div class="pain-card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
-                <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
-                <path d="M4.93 4.93l14.14 14.14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="pain-card-title">O rastreamento não funciona — as campanhas rodam às cegas</h3>
-            <p class="pain-card-desc">Sem dados de qualidade, o algoritmo não aprende, os públicos pioram e o custo por resultado só sobe com o tempo.</p>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="pain-card animate" data-delay="3">
-            <div class="pain-card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="pain-card-title">Já troquei de agência mas o problema continua</h3>
-            <p class="pain-card-desc">Relatórios cheios de métricas de vaidade, mas as vendas não aparecem. Você paga pela gestão e não tem clareza sobre o retorno real.</p>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="pain-card animate" data-delay="4">
-            <div class="pain-card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <path d="M3 17l4-8 4 4 4-6 4 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M3 20h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="pain-card-title">A página recebe tráfego, mas as pessoas não compram</h3>
-            <p class="pain-card-desc">Você paga para trazer visitas, mas elas chegam e vão embora. O funil vaza — e cada clique desperdiçado é dinheiro jogado fora.</p>
-          </div>
-
-        </div><!-- /problems-grid -->
-
-        <!-- Nota de encerramento -->
-        <div class="problems-closing animate" data-delay="3">
-          <div class="problems-closing-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M12 8v4m0 4h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <p class="problems-closing-text">
-            <strong>Se você se identificou com qualquer uma dessas situações, não é falta de orçamento nem de produto.</strong> É falta de estrutura. E isso tem solução.
-          </p>
-        </div>
-
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 3: AGITAÇÃO / CONSEQUÊNCIAS ====== -->
-    <section class="agitation" id="consequencias" aria-labelledby="agitation-title">
+    <section class="strip">
       <div class="container">
-
-        <div class="animate" data-delay="0">
-          <span class="section-eyebrow">O verdadeiro custo</span>
-        </div>
-
-        <div class="agitation-grid">
-
-          <!-- Lado esquerdo: declaração -->
-          <div class="agitation-statement">
-            <h2 class="agitation-quote animate" data-delay="1" id="agitation-title">
-              Cada mês sem estrutura de dados é um mês pagando
-              <span class="highlight"> para alimentar o algoritmo do concorrente.</span>
-            </h2>
-            <p class="agitation-desc animate" data-delay="2">
-              Sem rastreamento correto, suas campanhas ensinam a plataforma com informações erradas. Esse aprendizado incorreto se acumula — e reverter custa tempo, dinheiro e paciência.
-            </p>
+        <div class="strip-shell reveal">
+          <div class="strip-card">
+            <strong>For DTC brands</strong>
+            <span>When you need more ad volume without sacrificing message clarity.</span>
           </div>
-
-          <!-- Lado direito: custos invisíveis -->
-          <div class="agitation-costs">
-
-            <div class="cost-item animate" data-delay="1">
-              <div class="cost-number" aria-hidden="true">01</div>
-              <div class="cost-content">
-                <h3 class="cost-title">Você paga até 3x mais por conversão</h3>
-                <p class="cost-desc">Campanhas com rastreamento ruim precisam de muito mais gasto para encontrar compradores. O custo por aquisição sobe sem que você perceba o motivo.</p>
-              </div>
-            </div>
-
-            <div class="cost-item animate" data-delay="2">
-              <div class="cost-number" aria-hidden="true">02</div>
-              <div class="cost-content">
-                <h3 class="cost-title">O algoritmo aprende errado — e piora com o tempo</h3>
-                <p class="cost-desc">A cada conversão não rastreada, a plataforma otimiza para o perfil errado. Quanto mais tempo passa, mais entorpecida fica a inteligência das suas campanhas.</p>
-              </div>
-            </div>
-
-            <div class="cost-item animate" data-delay="3">
-              <div class="cost-number" aria-hidden="true">03</div>
-              <div class="cost-content">
-                <h3 class="cost-title">Sem dados claros, você não sabe o que escalar</h3>
-                <p class="cost-desc">Medo de aumentar o orçamento por falta de clareza mantém seu negócio estagnado. Você deixa de crescer não por falta de dinheiro, mas por falta de informação.</p>
-              </div>
-            </div>
-
-          </div><!-- /agitation-costs -->
-        </div><!-- /agitation-grid -->
-
-        <!-- Bridge para solução -->
-        <div class="agitation-bridge animate" data-delay="2">
-          <p class="agitation-bridge-text">
-            A boa notícia: tudo isso tem <span>uma causa técnica específica</span> — e uma solução concreta.
-          </p>
+          <div class="strip-card">
+            <strong>For info offers</strong>
+            <span>When your offer needs stronger hooks, proof, and direct-response energy.</span>
+          </div>
+          <div class="strip-card">
+            <strong>For lead gen</strong>
+            <span>When cold audiences must understand the value fast and click now.</span>
+          </div>
+          <div class="strip-card">
+            <strong>For creative testing</strong>
+            <span>When your media buying needs more variations, not just prettier edits.</span>
+          </div>
         </div>
-
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 4: SOLUÇÃO / APRESENTAÇÃO VERTIX ====== -->
-    <section class="solution" id="solucao" aria-labelledby="solution-title">
+    <section class="section" id="problem">
       <div class="container">
-
-        <!-- Cabeçalho -->
-        <div class="solution-header">
-          <div class="animate" data-delay="0">
-            <span class="section-eyebrow">A solução</span>
-          </div>
-
-          <h2 class="solution-title animate" data-delay="1" id="solution-title">
-            A Vertix não é uma agência.<br>
-            <span class="highlight">É uma infraestrutura de crescimento.</span>
-          </h2>
-
-          <p class="solution-subtitle animate" data-delay="2">
-            Enquanto a maioria das agências entrega relatórios, a Vertix constrói o sistema que transforma cada real investido em dados, e cada dado em decisão — do tráfego à conversão.
-          </p>
+        <div class="section-head reveal">
+          <p class="section-label">Why brands stall</p>
+          <h2 class="section-title">Most ads do not lose because the footage is ugly. They lose because the creative logic is weak.</h2>
+          <p class="section-copy">A good-looking edit is not enough. If the hook is flat, the structure drags, or the offer lands too late, cold traffic leaves before the pitch has a chance to work.</p>
         </div>
 
-        <!-- 4 Pilares -->
-        <div class="solution-pillars">
-
-          <!-- Pilar 1: Tráfego Pago -->
-          <div class="pillar-card animate" data-delay="1">
-            <p class="pillar-number">01</p>
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3 class="pillar-title">Tráfego Pago</h3>
-            <p class="pillar-desc">Campanhas de alta performance no META Ads e Google Ads com estratégia orientada por dados reais do seu negócio.</p>
-          </div>
-
-          <!-- Pilar 2: Rastreamento -->
-          <div class="pillar-card animate" data-delay="2">
-            <p class="pillar-number">02</p>
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3 class="pillar-title">Rastreamento & Dados</h3>
-            <p class="pillar-desc">Infraestrutura de tracking precisa com Pixel, GTM e CAPI — para que o algoritmo aprenda com os compradores certos.</p>
-          </div>
-
-          <!-- Pilar 3: Páginas & Funis -->
-          <div class="pillar-card animate" data-delay="3">
-            <p class="pillar-number">03</p>
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M3 9h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                <path d="M9 21V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="pillar-title">Páginas & Funis</h3>
-            <p class="pillar-desc">Sites, landing pages e páginas de vendas construídas para converter — com copy persuasivo e estrutura técnica otimizada.</p>
-          </div>
-
-          <!-- Pilar 4: Conteúdo & Social -->
-          <div class="pillar-card animate" data-delay="4">
-            <p class="pillar-number">04</p>
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <rect x="2" y="2" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                <rect x="13" y="2" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                <rect x="2" y="13" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                <rect x="13" y="13" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-              </svg>
-            </div>
-            <h3 class="pillar-title">Conteúdo & Social</h3>
-            <p class="pillar-desc">Produção de conteúdo estratégico para redes sociais que aquece audiência, gera autoridade e alimenta o funil de vendas.</p>
-          </div>
-
-        </div><!-- /solution-pillars -->
-
-        <!-- Sistema integrado -->
-        <div class="solution-system animate" data-delay="3">
-          <div class="solution-system-text">
-            <p class="solution-system-label">Por que funciona</p>
-            <p class="solution-system-headline">
-              Os quatro pilares operam como <strong>um único sistema integrado</strong> — e não como serviços isolados.
-            </p>
-          </div>
-          <div class="solution-system-divider" aria-hidden="true"></div>
-          <p class="solution-system-desc">
-            Tráfego sem rastreamento é gasto. Rastreamento sem página otimizada é dado perdido. Página sem conteúdo é clique frio. <strong>A Vertix conecta cada peça — e você só vê o resultado.</strong>
-          </p>
+        <div class="problem-grid">
+          <article class="glass problem-card reveal">
+            <span class="card-index">01</span>
+            <h3>Weak openings</h3>
+            <p>The first seconds feel generic, so the ad never earns attention from paid traffic.</p>
+          </article>
+          <article class="glass problem-card reveal">
+            <span class="card-index">02</span>
+            <h3>Pretty but not persuasive</h3>
+            <p>The edit looks polished, but it does not create urgency, clarity, or desire to click.</p>
+          </article>
+          <article class="glass problem-card reveal">
+            <span class="card-index">03</span>
+            <h3>No testing system</h3>
+            <p>Brands keep waiting for a single winner instead of generating more angles and more usable variants.</p>
+          </article>
         </div>
-
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 5: SERVIÇOS DETALHADOS ====== -->
-    <section class="services" id="servicos" aria-labelledby="services-title">
+    <section class="section" id="offer">
       <div class="container">
-
-        <div class="services-header">
-          <div class="animate" data-delay="0">
-            <span class="section-eyebrow">O que está incluso</span>
-          </div>
-          <h2 class="section-title animate" data-delay="1" id="services-title">
-            Tudo que você precisa para <span class="highlight">parar de adivinhar e começar a escalar.</span>
-          </h2>
-          <p class="section-subtitle animate" data-delay="2">
-            Cada serviço foi pensado para funcionar em conjunto — mas pode ser contratado de forma modular, conforme a sua necessidade.
-          </p>
+        <div class="section-head reveal">
+          <p class="section-label">What Vertix does</p>
+          <h2 class="section-title">Performance creative built around hooks, angles, pacing, proof, and sales intent.</h2>
+          <p class="section-copy">Vertix is positioned for brands that care about conversion, not just aesthetics. The goal is to turn your offer into paid social creative that feels native to the platform and persuasive to the audience.</p>
         </div>
 
-        <div class="services-scroll-wrapper animate" data-delay="2">
-          <div class="services-scroll" id="servicesCarousel" role="list">
-
-            <!-- Card 1: Tráfego Pago -->
-            <div class="service-card" role="listitem">
-              <div class="service-card-head">
-                <div class="service-card-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <div class="service-card-meta">
-                  <p class="service-card-num">01</p>
-                  <h3 class="service-card-title">Tráfego Pago</h3>
-                </div>
-              </div>
-              <p class="service-card-desc">
-                Gestão de campanhas nas principais plataformas do mercado — com estratégia, criatividade e otimização orientada a resultados reais.
-              </p>
-              <div class="service-platforms" aria-label="Plataformas">
-                <span class="service-platform-badge">Meta Ads</span>
-                <span class="service-platform-badge">Google Ads</span>
-                <span class="service-platform-badge">TikTok Ads</span>
-                <span class="service-platform-badge">Pinterest Ads</span>
-              </div>
-              <div class="service-card-divider" aria-hidden="true"></div>
-              <ul class="service-list">
-                <li>Otimização contínua de campanhas</li>
-                <li>Relatórios semanais e mensais</li>
-                <li>Investimento inteligente por canal</li>
-              </ul>
-            </div>
-
-            <!-- Card 2: Traqueamento de Dados -->
-            <div class="service-card" role="listitem">
-              <div class="service-card-head">
-                <div class="service-card-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <div class="service-card-meta">
-                  <p class="service-card-num">02</p>
-                  <h3 class="service-card-title">Traqueamento de Dados</h3>
-                </div>
-              </div>
-              <p class="service-card-desc">
-                Infraestrutura de dados que revela cada etapa da jornada do cliente — do clique à conversão.
-              </p>
-              <div class="service-card-divider" aria-hidden="true"></div>
-              <div class="service-feature">
-                <p class="service-feature-title">Google Analytics 4 + UTMs</p>
-                <p class="service-feature-desc">Saiba exatamente de onde vêm suas vendas e identifique os furos no seu funil.</p>
-              </div>
-              <div class="service-feature">
-                <p class="service-feature-title">GTM · Pixel · API de Conversões</p>
-                <p class="service-feature-desc">As três ferramentas integradas para gastar menos e vender mais — com campanhas mais inteligentes e CPA mais baixo.</p>
-              </div>
-            </div>
-
-            <!-- Card 3: Páginas de Vendas -->
-            <div class="service-card" role="listitem">
-              <div class="service-card-head">
-                <div class="service-card-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
-                    <path d="M3 9h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                    <path d="M9 21V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                  </svg>
-                </div>
-                <div class="service-card-meta">
-                  <p class="service-card-num">03</p>
-                  <h3 class="service-card-title">Páginas de Vendas</h3>
-                </div>
-              </div>
-              <p class="service-card-desc">
-                Páginas otimizadas com carregamento rápido e comunicação persuasiva para converter mais visitantes em clientes.
-              </p>
-              <div class="service-card-divider" aria-hidden="true"></div>
-              <ul class="service-list">
-                <li>Landing pages de alta conversão</li>
-                <li>Sites institucionais profissionais</li>
-                <li>Copy persuasivo estratégico incluso</li>
-                <li>Carregamento ultrarrápido</li>
-                <li>Estrutura técnica focada em conversão</li>
-              </ul>
-            </div>
-
-            <!-- Card 4: Conteúdo & Social Media -->
-            <div class="service-card" role="listitem">
-              <div class="service-card-head">
-                <div class="service-card-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <rect x="2" y="2" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                    <rect x="13" y="2" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                    <rect x="2" y="13" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                    <rect x="13" y="13" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                  </svg>
-                </div>
-                <div class="service-card-meta">
-                  <p class="service-card-num">04</p>
-                  <h3 class="service-card-title">Conteúdo & Social Media</h3>
-                </div>
-              </div>
-              <p class="service-card-desc">
-                Conteúdos com design, edição e comunicação avançados — que atraem o público certo e aumentam o nível de consciência para a sua solução.
-              </p>
-              <div class="service-card-divider" aria-hidden="true"></div>
-              <ul class="service-list">
-                <li>Design e edição profissional</li>
-                <li>Comunicação estratégica e persuasiva</li>
-                <li>Atração do público certo</li>
-                <li>Aumento do nível de consciência</li>
-                <li>Alinhado às campanhas ativas</li>
-              </ul>
-            </div>
-
-          </div><!-- /services-scroll -->
-
-          <!-- Dots de paginação -->
-          <div class="services-dots" role="tablist" aria-label="Serviços">
-            <button class="services-dot active" role="tab" aria-label="Tráfego Pago" data-index="0"></button>
-            <button class="services-dot" role="tab" aria-label="Traqueamento" data-index="1"></button>
-            <button class="services-dot" role="tab" aria-label="Páginas" data-index="2"></button>
-            <button class="services-dot" role="tab" aria-label="Conteúdo" data-index="3"></button>
+        <div class="offer-layout">
+          <div class="offer-grid">
+            <article class="glass offer-card reveal">
+              <span class="card-index">A1</span>
+              <h3>UGC-style direct-response ads</h3>
+              <p>Fast, native-feeling creatives built to feel natural in-feed while still carrying strong sales structure.</p>
+            </article>
+            <article class="glass offer-card reveal">
+              <span class="card-index">A2</span>
+              <h3>AI avatar video ads</h3>
+              <p>Avatar-based creatives with lip sync, movement, and pacing designed for offer delivery and scale.</p>
+            </article>
+            <article class="glass offer-card reveal">
+              <span class="card-index">A3</span>
+              <h3>Motion-led ad edits</h3>
+              <p>Dynamic transitions, rhythm, subtitles, visual emphasis, and edit energy built to support the pitch.</p>
+            </article>
+            <article class="glass offer-card reveal">
+              <span class="card-index">A4</span>
+              <h3>Creative variations for testing</h3>
+              <p>Multiple hooks, angles, pacing choices, and structures so your media buying team has more to test.</p>
+            </article>
           </div>
-        </div><!-- /services-scroll-wrapper -->
 
+          <aside class="glass offer-callout reveal">
+            <div>
+              <p class="section-label">Positioning</p>
+              <h3 class="callout-quote">This is not <em>video production</em> as decoration. This is creative made to sell.</h3>
+              <div class="callout-list">
+                <div class="callout-item">Built for Meta, TikTok, and YouTube Shorts environments.</div>
+                <div class="callout-item">Structured for cold traffic attention, message retention, and CTA movement.</div>
+                <div class="callout-item">Useful for ecommerce, lead generation, and info-product offers.</div>
+              </div>
+            </div>
+            <a class="btn btn-secondary" href="#work">See the work in motion</a>
+          </aside>
+        </div>
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 6: COMO FUNCIONA ====== -->
-    <section class="how-it-works" id="como-funciona" aria-labelledby="hiw-title">
+    <section class="section" id="work">
       <div class="container">
-
-        <div class="how-it-works-header">
-          <div class="animate" data-delay="0">
-            <span class="section-eyebrow">Como funciona</span>
+        <div class="showcase-head reveal">
+          <div class="section-head" style="margin-bottom: 0;">
+            <p class="section-label">Selected work</p>
+            <h2 class="section-title">Real pieces from the Vertix portfolio.</h2>
+            <p class="section-copy">A sample of the visual direction, speed, and ad energy you can expect. For the full library, open the portfolio.</p>
           </div>
-          <h2 class="section-title animate" data-delay="1" id="hiw-title">
-            Do primeiro contato ao<br>
-            <span class="highlight">resultado mensurável.</span>
-          </h2>
-          <p class="section-subtitle animate" data-delay="2">
-            Um processo estruturado em 4 etapas — pensado para entregar clareza, velocidade e resultado desde o primeiro dia.
-          </p>
+          <a class="showcase-link" href="https://portfolio.vertixmkt.com" target="_blank" rel="noopener noreferrer">Open full portfolio</a>
         </div>
 
-        <div class="steps-list">
-
-          <!-- Passo 1 -->
-          <div class="step-item animate" data-delay="1">
-            <div class="step-num" aria-hidden="true">01</div>
-            <div class="step-content">
-              <span class="step-tag">Diagnóstico</span>
-              <h3 class="step-title">Entendemos seu negócio antes de tocar em qualquer campanha</h3>
-              <p class="step-desc">
-                Fazemos uma auditoria completa do seu tráfego atual, traqueamento existente e estrutura de conversão. <strong>Identificamos exatamente onde está o problema</strong> — e o que precisa ser construído do zero.
-              </p>
-              <span class="step-badge">Semana 1</span>
+        <div class="showcase-grid">
+          <article class="glass video-card reveal">
+            <div class="video-frame">
+              <video autoplay muted loop playsinline preload="metadata" poster="https://portfolio.vertixmkt.com/posters/portfolio-16.jpg">
+                <source src="https://portfolio.vertixmkt.com/media/portfolio-16.mp4" type="video/mp4">
+              </video>
             </div>
-          </div>
-
-          <!-- Passo 2 -->
-          <div class="step-item animate" data-delay="2">
-            <div class="step-num" aria-hidden="true">02</div>
-            <div class="step-content">
-              <span class="step-tag">Estrutura</span>
-              <h3 class="step-title">Construímos a infraestrutura de dados do zero</h3>
-              <p class="step-desc">
-                Configuramos Pixel, GTM, CAPI e Analytics com traqueamento preciso de cada evento relevante. <strong>A partir daqui, cada conversão é registrada</strong> — e o algoritmo começa a aprender com dados reais.
-              </p>
-              <span class="step-badge">Semanas 1–2</span>
+            <div class="video-meta">
+              <span>AI avatar</span>
+              <span>31s</span>
             </div>
-          </div>
-
-          <!-- Passo 3 -->
-          <div class="step-item animate" data-delay="3">
-            <div class="step-num" aria-hidden="true">03</div>
-            <div class="step-content">
-              <span class="step-tag">Ativação</span>
-              <h3 class="step-title">Lançamos as campanhas com estratégia e criativos testados</h3>
-              <p class="step-desc">
-                Com a estrutura pronta, ativamos as campanhas no META, Google, TikTok ou Pinterest — conforme o seu canal. <strong>Cada real investido já está sendo rastreado</strong> e otimizado em tempo real.
-              </p>
-              <span class="step-badge">A partir da semana 2</span>
-            </div>
-          </div>
-
-          <!-- Passo 4 -->
-          <div class="step-item animate" data-delay="4">
-            <div class="step-num" aria-hidden="true">04</div>
-            <div class="step-content">
-              <span class="step-tag">Crescimento</span>
-              <h3 class="step-title">Otimizamos, escalamos e você acompanha tudo</h3>
-              <p class="step-desc">
-                Com relatórios semanais e mensais, você sabe exatamente o que está acontecendo — sem achismos. <strong>Tomamos decisões baseadas em dados</strong> para escalar o que funciona e cortar o que não funciona.
-              </p>
-              <span class="step-badge">Contínuo</span>
-            </div>
-          </div>
-
-        </div><!-- /steps-list -->
-      </div>
-    </section>
-
-    <!-- ====== SEÇÃO 7: RESULTADOS / BENEFÍCIOS ====== -->
-    <section class="results" id="resultados" aria-labelledby="results-title">
-      <div class="container">
-
-        <div class="animate" data-delay="0">
-          <span class="section-eyebrow">O que muda</span>
-        </div>
-
-        <h2 class="section-title animate" data-delay="1" id="results-title">
-          O que você ganha quando<br>
-          <span class="highlight">tudo funciona junto.</span>
-        </h2>
-
-        <p class="section-subtitle animate" data-delay="2">
-          Não vendemos ferramentas isoladas. Vendemos clareza, controle e crescimento — com dados que você consegue ler e decisões que fazem sentido.
-        </p>
-
-        <!-- Grid de benefícios -->
-        <div class="results-grid">
-
-          <!-- Benefício 1 -->
-          <div class="result-card animate" data-delay="1">
-            <div class="result-card-top">
-              <div class="result-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                  <path d="M3 17l4-8 4 4 4-6 4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M21 21H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="result-metric">+40–70%</span>
-            </div>
-            <h3 class="result-title">ROAS médio após reestruturação</h3>
-            <p class="result-desc">Campanhas alimentadas com dados corretos aprendem mais rápido e gastam menos para encontrar compradores qualificados.</p>
-          </div>
-
-          <!-- Benefício 2 -->
-          <div class="result-card animate" data-delay="2">
-            <div class="result-card-top">
-              <div class="result-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
-                  <path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="result-metric">-30%</span>
-            </div>
-            <h3 class="result-title">Custo por lead em média</h3>
-            <p class="result-desc">Traqueamento preciso elimina o desperdício de verba em públicos que nunca convertem — e redireciona o budget para o que funciona.</p>
-          </div>
-
-          <!-- Benefício 3 -->
-          <div class="result-card animate" data-delay="3">
-            <div class="result-card-top">
-              <div class="result-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                  <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
-                  <path d="M8 12h8M8 8h8M8 16h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="result-metric">100%</span>
-            </div>
-            <h3 class="result-title">Visibilidade do funil de vendas</h3>
-            <p class="result-desc">Você passa a saber exatamente onde cada real é investido, em qual etapa os leads abandonam e qual criativo está convertendo mais.</p>
-          </div>
-
-          <!-- Benefício 4 -->
-          <div class="result-card animate" data-delay="1">
-            <div class="result-card-top">
-              <div class="result-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                  <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <span class="result-metric">Semana 1</span>
-            </div>
-            <h3 class="result-title">Infraestrutura de dados instalada</h3>
-            <p class="result-desc">Pixel, CAPI, GTM e Analytics configurados e funcionando — sem precisar esperar semanas para começar a colher dados reais.</p>
-          </div>
-
-          <!-- Benefício 5 -->
-          <div class="result-card animate" data-delay="2">
-            <div class="result-card-top">
-              <div class="result-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                  <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/>
-                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="result-metric">Relatório semanal</span>
-            </div>
-            <h3 class="result-title">Comunicação direta, sem enrolação</h3>
-            <p class="result-desc">Relatórios semanais em linguagem clara, reuniões objetivas e acesso direto ao gestor — você nunca fica no escuro sobre o que está acontecendo.</p>
-          </div>
-
-          <!-- Benefício 6 -->
-          <div class="result-card animate" data-delay="3">
-            <div class="result-card-top">
-              <div class="result-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                  <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                  <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <span class="result-metric">Sistema modular</span>
-            </div>
-            <h3 class="result-title">Escala quando você estiver pronto</h3>
-            <p class="result-desc">A estrutura que montamos cresce com você. Mais verba, mais canais, mais produtos — a base já está feita para suportar a expansão.</p>
-          </div>
-
-        </div><!-- /results-grid -->
-
-        <!-- Faixa de destaque -->
-        <div class="results-highlight animate" data-delay="2">
-          <p class="results-highlight-text">
-            Empresas que combinam <strong>tráfego pago + traqueamento preciso + página otimizada</strong> têm em média <strong>3× mais retorno</strong> do que as que gerenciam cada canal de forma isolada.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====== SEÇÃO 8: PROVA SOCIAL / DEPOIMENTOS ====== -->
-    <section class="testimonials" id="depoimentos" aria-labelledby="testimonials-title">
-      <div class="container">
-
-        <div class="animate" data-delay="0">
-          <span class="section-eyebrow">Depoimentos</span>
-        </div>
-
-        <h2 class="section-title animate" data-delay="1" id="testimonials-title">
-          Quem já parou de adivinhar<br>
-          <span class="highlight">e começou a escalar.</span>
-        </h2>
-
-        <div class="testimonials-grid">
-
-          <article class="testi-card animate" data-delay="1">
-            <div class="testi-stars" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="testi-quote">
-              "Em 3 semanas a Vertix identificou que metade do nosso orçamento estava indo para públicos que nunca compravam. Reestruturamos tudo e o CPL caiu quase 40% no mês seguinte."
-            </blockquote>
-            <footer class="testi-footer">
-              <div class="testi-avatar" aria-hidden="true">CA</div>
-              <div>
-                <p class="testi-name">Carlos A.</p>
-                <p class="testi-role">Fundador · E-commerce de Moda</p>
-              </div>
-            </footer>
+            <h3>Visual effects, transitions, soundtrack, direct-response rhythm.</h3>
+            <p>A high-energy vertical ad built to feel native, fast, and conversion-oriented from the first seconds.</p>
           </article>
 
-          <article class="testi-card animate" data-delay="2">
-            <div class="testi-stars" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="testi-quote">
-              "Antes eu olhava pro painel de anúncios e não entendia nada. Hoje recebo relatório semanal, sei exatamente o que está funcionando e consigo tomar decisão sem depender de ninguém."
-            </blockquote>
-            <footer class="testi-footer">
-              <div class="testi-avatar" aria-hidden="true">RM</div>
-              <div>
-                <p class="testi-name">Renata M.</p>
-                <p class="testi-role">CEO · Clínica de Estética</p>
-              </div>
-            </footer>
+          <article class="glass video-card reveal">
+            <div class="video-frame">
+              <video autoplay muted loop playsinline preload="metadata" poster="https://portfolio.vertixmkt.com/posters/portfolio-15.jpg">
+                <source src="https://portfolio.vertixmkt.com/media/portfolio-15.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-meta">
+              <span>Motion design</span>
+              <span>21s</span>
+            </div>
+            <h3>Avatar-led creative with stronger visual punctuation and tighter storytelling flow.</h3>
+            <p>Designed to keep attention moving while the message lands clearly and fast.</p>
           </article>
 
-          <article class="testi-card animate" data-delay="3">
-            <div class="testi-stars" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="testi-quote">
-              "A parte do traqueamento mudou tudo. O pixel estava disparando eventos duplicados e o algoritmo aprendia errado. Depois da correção, as campanhas melhoraram sozinhas em duas semanas."
-            </blockquote>
-            <footer class="testi-footer">
-              <div class="testi-avatar" aria-hidden="true">FS</div>
-              <div>
-                <p class="testi-name">Felipe S.</p>
-                <p class="testi-role">Diretor de Marketing · Infoprodutos</p>
-              </div>
-            </footer>
+          <article class="glass video-card reveal">
+            <div class="video-frame">
+              <video autoplay muted loop playsinline preload="metadata" poster="https://portfolio.vertixmkt.com/posters/portfolio-03.jpg">
+                <source src="https://portfolio.vertixmkt.com/media/portfolio-03.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-meta">
+              <span>Ad creative</span>
+              <span>1m13s</span>
+            </div>
+            <h3>Longer-form paid social creative that still preserves pace, clarity, and offer momentum.</h3>
+            <p>Useful when the sale needs a little more context, proof, and argument before the click.</p>
           </article>
-
-          <article class="testi-card testi-card--featured animate" data-delay="1">
-            <div class="testi-stars" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="testi-quote">
-              "Contratei achando que era só gestão de tráfego. Recebi muito mais: página refeita, traqueamento completo e um sistema que escalou meu faturamento em 2,8× em 90 dias. Vale cada centavo."
-            </blockquote>
-            <footer class="testi-footer">
-              <div class="testi-avatar" aria-hidden="true">LB</div>
-              <div>
-                <p class="testi-name">Luciana B.</p>
-                <p class="testi-role">Fundadora · Loja de Suplementos</p>
-              </div>
-            </footer>
-          </article>
-
-          <article class="testi-card animate" data-delay="2">
-            <div class="testi-stars" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="testi-quote">
-              "Tínhamos uma agência anterior que entregava print bonito mas sem resultado real. Com a Vertix, a primeira coisa que fizeram foi mostrar onde o dinheiro estava vazando. Credibilidade imediata."
-            </blockquote>
-            <footer class="testi-footer">
-              <div class="testi-avatar" aria-hidden="true">MN</div>
-              <div>
-                <p class="testi-name">Marcos N.</p>
-                <p class="testi-role">Sócio · Escola de Idiomas</p>
-              </div>
-            </footer>
-          </article>
-
-          <article class="testi-card animate" data-delay="3">
-            <div class="testi-stars" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="testi-quote">
-              "O que mais me surpreendeu foi a velocidade. Em uma semana já tínhamos dados confiáveis, em duas já ajustamos as campanhas. Não precisa esperar meses para ver resultado."
-            </blockquote>
-            <footer class="testi-footer">
-              <div class="testi-avatar" aria-hidden="true">JP</div>
-              <div>
-                <p class="testi-name">Juliana P.</p>
-                <p class="testi-role">Gerente Comercial · SaaS B2B</p>
-              </div>
-            </footer>
-          </article>
-
-        </div><!-- /testimonials-grid -->
-
-        <p class="testi-note animate" data-delay="2">
-          * Depoimentos de clientes reais. Resultados podem variar conforme setor, verba e histórico de campanha.
-        </p>
-
+        </div>
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 9: AUTORIDADE / CREDENCIAIS ====== -->
-    <section class="authority" id="sobre" aria-labelledby="authority-title">
+    <section class="section" id="process">
       <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">Process</p>
+          <h2 class="section-title">A simple creative flow built for speed and clarity.</h2>
+          <p class="section-copy">The process is designed to turn your offer into usable ad creative fast, without wasting time on vague direction or bloated handoff loops.</p>
+        </div>
 
-        <div class="authority-inner">
+        <div class="process-grid">
+          <article class="glass process-card reveal">
+            <span class="card-index">01</span>
+            <h3>Offer intake</h3>
+            <p>You send the offer, angle, assets, and target audience context so the creative starts from strategy.</p>
+          </article>
+          <article class="glass process-card reveal">
+            <span class="card-index">02</span>
+            <h3>Hook and angle direction</h3>
+            <p>The ad structure gets shaped around attention, curiosity, pain points, and the strongest sale entry.</p>
+          </article>
+          <article class="glass process-card reveal">
+            <span class="card-index">03</span>
+            <h3>Edit and variation build</h3>
+            <p>Videos are cut with pacing, captions, motion, and platform-native energy, plus test-friendly variations when needed.</p>
+          </article>
+          <article class="glass process-card reveal">
+            <span class="card-index">04</span>
+            <h3>Delivery for launch</h3>
+            <p>You receive finished vertical creatives ready for your paid social workflow and performance testing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-          <!-- Coluna esquerda: copy -->
-          <div class="authority-copy">
-            <div class="animate" data-delay="0">
-              <span class="section-eyebrow">Por que a Vertix</span>
-            </div>
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label">Offer structure</p>
+          <h2 class="section-title">Three ways to package the service for U.S. buyers.</h2>
+          <p class="section-copy">These offers are positioned around business outcomes and creative volume, not around generic editing hours.</p>
+        </div>
 
-            <h2 class="section-title animate" data-delay="1" id="authority-title">
-              Não somos mais uma<br>
-              <span class="highlight">agência de tráfego.</span>
-            </h2>
-
-            <p class="authority-lead animate" data-delay="2">
-              Somos uma parceira de crescimento. A diferença está em como olhamos para o seu negócio — não por métrica isolada, mas pelo sistema completo.
-            </p>
-
-            <ul class="authority-list animate" data-delay="3">
-              <li class="authority-item">
-                <span class="authority-check" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                    <path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-                <span>Gestor dedicado ao seu negócio — não um estagiário rotativo</span>
-              </li>
-              <li class="authority-item">
-                <span class="authority-check" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                    <path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-                <span>Estrutura de dados própria — não dependemos só do painel das plataformas</span>
-              </li>
-              <li class="authority-item">
-                <span class="authority-check" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                    <path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-                <span>Transparência total: você vê os dados brutos, não só o resumo bonito</span>
-              </li>
-              <li class="authority-item">
-                <span class="authority-check" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                    <path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-                <span>Cobramos por resultado — sem taxas ocultas, sem contratos longos sem saída</span>
-              </li>
+        <div class="packages-grid">
+          <article class="glass package-card reveal">
+            <span class="package-tag">Starter offer</span>
+            <h3>Creative Sprint</h3>
+            <p>A fast batch for brands that need fresh ad concepts quickly.</p>
+            <ul class="package-list">
+              <li>Ideal for testing new hooks and sales angles.</li>
+              <li>Useful when a brand needs more usable ad volume this week.</li>
+              <li>Strong option for first-time clients.</li>
             </ul>
-          </div>
+          </article>
 
-          <!-- Coluna direita: números + plataformas -->
-          <div class="authority-stats animate" data-delay="2">
+          <article class="glass package-card reveal">
+            <span class="package-tag">Core offer</span>
+            <h3>Monthly Creative Engine</h3>
+            <p>Ongoing performance creative for brands that run traffic consistently.</p>
+            <ul class="package-list">
+              <li>Monthly cadence of ad edits and test variants.</li>
+              <li>Good fit for scaling offers that need fresh creative often.</li>
+              <li>Best when media buying depends on repeated creative iteration.</li>
+            </ul>
+          </article>
 
-            <div class="stat-grid">
-              <div class="stat-item">
-                <span class="stat-value">+3 anos</span>
-                <span class="stat-label">de experiência em performance</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-value">R$ 600k+</span>
-                <span class="stat-label">em verba gerenciada</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-value">4 canais</span>
-                <span class="stat-label">Meta, Google, TikTok, Pinterest</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-value">30 dias</span>
-                <span class="stat-label">de garantia incondicional</span>
-              </div>
-            </div>
-
-            <!-- Plataformas -->
-            <div class="platforms-block">
-              <p class="platforms-label">Operamos em</p>
-              <div class="platforms-row">
-                <span class="platform-badge">Meta Ads</span>
-                <span class="platform-badge">Google Ads</span>
-                <span class="platform-badge">TikTok Ads</span>
-                <span class="platform-badge">Pinterest Ads</span>
-                <span class="platform-badge">GA4</span>
-                <span class="platform-badge">GTM</span>
-                <span class="platform-badge">CAPI</span>
-              </div>
-            </div>
-
-          </div>
-        </div><!-- /authority-inner -->
-
-      </div>
-    </section>
-
-    <!-- SEÇÃO 10: PLANOS E PREÇOS — temporariamente removida -->
-
-    <!-- ====== SEÇÃO 11: GARANTIA ====== -->
-    <section class="guarantee" id="garantia" aria-labelledby="guarantee-title">
-      <div class="container">
-        <div class="guarantee-inner animate" data-delay="1">
-
-          <div class="guarantee-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
-              <path d="M24 4L6 12v12c0 11.05 7.68 21.37 18 24 10.32-2.63 18-12.95 18-24V12L24 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-              <path d="M16 24l6 6 10-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-
-          <div class="guarantee-content">
-            <h2 class="guarantee-title" id="guarantee-title">
-              Garantia de <span class="highlight">30 dias</span> — sem burocracia.
-            </h2>
-            <p class="guarantee-text">
-              Se em 30 dias você sentir que não foi a decisão certa, devolvemos 100% do investimento. Sem formulários complicados, sem "mas", sem "porém". Nossa confiança no resultado é tão alta que não precisamos de contrato para te prender — precisamos de resultado para te manter.
-            </p>
-            <div class="guarantee-badges">
-              <span class="guarantee-badge">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                100% do valor devolvido
-              </span>
-              <span class="guarantee-badge">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Sem perguntas difíceis
-              </span>
-              <span class="guarantee-badge">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Sem contrato de fidelidade
-              </span>
-            </div>
-          </div>
-
+          <article class="glass package-card reveal">
+            <span class="package-tag">Differentiator</span>
+            <h3>Hybrid Performance Build</h3>
+            <p>AI avatars, UGC feel, motion design, and stronger visual effects combined in one system.</p>
+            <ul class="package-list">
+              <li>Useful when the brand needs something sharper than standard UGC edits.</li>
+              <li>Good for info offers, lead gen, and aggressive direct-response angles.</li>
+              <li>Built to stand out without losing conversion intent.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 12: FAQ ====== -->
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="section" id="faq">
       <div class="container">
-
-        <div class="animate" data-delay="0">
-          <span class="section-eyebrow">Dúvidas</span>
+        <div class="section-head reveal">
+          <p class="section-label">FAQ</p>
+          <h2 class="section-title">The most likely questions before someone reaches out.</h2>
         </div>
-        <h2 class="section-title animate" data-delay="1" id="faq-title">
-          Perguntas <span class="highlight">frequentes.</span>
-        </h2>
 
-        <div class="faq-list animate" data-delay="2">
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              Qual o investimento mínimo em anúncios recomendado?
-              <span class="faq-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </summary>
-            <p class="faq-answer">
-              Trabalhamos com clientes a partir de R$ 2.000/mês em verba de anúncios. Abaixo disso, os algoritmos não têm dados suficientes para aprender e otimizar com eficiência. Para resultados consistentes, recomendamos entre R$ 3.000 e R$ 10.000/mês dependendo do setor.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              Em quanto tempo começo a ver resultados?
-              <span class="faq-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </summary>
-            <p class="faq-answer">
-              Na primeira semana já temos o traqueamento funcionando e os dados corretos chegando. Nas primeiras duas semanas as campanhas já estão rodando com estrutura correta. Os primeiros resultados concretos aparecem geralmente entre 30 e 60 dias — o tempo que o algoritmo precisa para aprender com dados reais.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              Preciso ter site ou página de vendas para contratar?
-              <span class="faq-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </summary>
-            <p class="faq-answer">
-              Não necessariamente. No plano Sistema Completo, criamos a página junto com você. Nos outros planos, avaliamos o que você já tem e fazemos recomendações de otimização. Uma página mal estruturada pode ser o maior limitante do seu ROAS — então isso entra no nosso diagnóstico inicial.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              Preciso assinar contrato longo?
-              <span class="faq-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </summary>
-            <p class="faq-answer">
-              Não. Trabalhamos com contratos mensais renováveis. Se em algum mês você quiser pausar ou encerrar, basta avisar com 15 dias de antecedência. E nos primeiros 30 dias, você tem garantia total — sem risco nenhum para você.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              Qual a diferença entre vocês e outras agências de tráfego?
-              <span class="faq-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </summary>
-            <p class="faq-answer">
-              A maioria das agências gerencia só as campanhas — e te entrega print de métricas de vaidade. A Vertix olha para o sistema completo: desde o traqueamento (para garantir que os dados são reais) até a página que recebe o clique. Você sabe exatamente para onde cada real está indo, e consegue tomar decisão com dados de verdade.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              Atendem qualquer tipo de negócio?
-              <span class="faq-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </summary>
-            <p class="faq-answer">
-              Trabalhamos com e-commerce, infoprodutos, serviços, clínicas, SaaS e negócios locais. O que importa é que você tenha produto ou serviço validado e esteja disposto a investir de forma consistente. Se não tiver certeza se o seu momento é o certo, a gente conversa antes de fechar qualquer coisa.
-            </p>
-          </details>
-
-        </div><!-- /faq-list -->
+        <div class="faq-grid">
+          <article class="glass faq-card reveal">
+            <h3>Do you only edit existing footage?</h3>
+            <p>No. Vertix can work from raw assets, voice, references, avatar workflows, or a clearer concept brief depending on the project.</p>
+          </article>
+          <article class="glass faq-card reveal">
+            <h3>Is this for ecommerce only?</h3>
+            <p>No. The service fits ecommerce, lead generation, info offers, coaching, and brands that rely on short-form paid social creative.</p>
+          </article>
+          <article class="glass faq-card reveal">
+            <h3>Can you create variations for testing?</h3>
+            <p>Yes. That is one of the main advantages of the offer. Variations are often more valuable than a single polished edit.</p>
+          </article>
+          <article class="glass faq-card reveal">
+            <h3>Do you work with U.S. brands remotely?</h3>
+            <p>Yes. The positioning of this page is specifically built for the American market and remote performance creative work.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ====== SEÇÃO 13: FORMULÁRIO DE CONTATO ====== -->
-    <section class="contact" id="contato" aria-labelledby="contact-title">
+    <section class="section cta" id="contact">
       <div class="container">
-        <div class="contact-inner animate" data-delay="1">
-
-          <!-- Info lateral -->
-          <div class="contact-info">
-            <span class="section-eyebrow">Contato</span>
-            <h2 class="contact-info-title" id="contact-title">
-              Fale com a<br><span class="highlight">gente agora.</span>
-            </h2>
-            <p class="contact-info-subtitle">
-              Preencha o formulário e entraremos em contato em até 2 horas. Se preferir, envie um e-mail diretamente ou fale pelo WhatsApp.
-            </p>
-            <a href="mailto:vertixmkt.info@gmail.com" class="contact-email-link">
-              <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M3 4h14a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V5a1 1 0 011-1z" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M2 5l8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-              vertixmkt.info@gmail.com
-            </a>
-            <a href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener" class="contact-email-link" style="margin-top:0">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="currentColor"/>
-                <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.366A9.954 9.954 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-              </svg>
-              WhatsApp
-            </a>
-          </div>
-
-          <!-- Formulário -->
-          <div class="contact-form" role="form" aria-label="Formulário de contato">
-
-            <div id="form-fields">
-              <!-- Formspree: substitua YOUR_FORM_ID pelo ID gerado em formspree.io -->
-              <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contact-form" novalidate>
-
-                <div class="form-row" style="margin-bottom: var(--space-4)">
-                  <div class="form-group">
-                    <label class="form-label" for="nome">Nome <span class="form-required" aria-hidden="true">*</span></label>
-                    <input class="form-input" type="text" id="nome" name="nome"
-                      placeholder="Seu nome completo" required autocomplete="name">
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="email">E-mail <span class="form-required" aria-hidden="true">*</span></label>
-                    <input class="form-input" type="email" id="email" name="email"
-                      placeholder="seu@email.com" required autocomplete="email">
-                  </div>
-                </div>
-
-                <div class="form-group" style="margin-bottom: var(--space-4)">
-                  <label class="form-label" for="telefone">Telefone <span class="form-required" aria-hidden="true">*</span></label>
-                  <input class="form-input" type="tel" id="telefone" name="telefone"
-                    placeholder="(00) 00000-0000" required autocomplete="tel">
-                </div>
-
-                <div class="form-group" style="margin-bottom: var(--space-5)">
-                  <label class="form-label" for="mensagem">Mensagem <span style="color:var(--color-text-faint); font-weight:400; text-transform:none; letter-spacing:0">(opcional)</span></label>
-                  <textarea class="form-textarea" id="mensagem" name="mensagem"
-                    placeholder="Conte um pouco sobre o seu negócio e o que está buscando..."></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-primary form-submit">
-                  Enviar mensagem
-                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                    <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </button>
-                <p class="form-note">Respondemos em até 2 horas nos dias úteis.</p>
-
-              </form>
+        <div class="cta-shell">
+          <article class="glass cta-main reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Ready to talk creative
             </div>
+            <h2 class="cta-title">If your brand needs video ads that <em>sell</em>, this is the next conversation.</h2>
+            <p class="cta-text">Send the offer, audience, and platform focus. Vertix can help shape the right creative direction and the right service format for what you are trying to sell.</p>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener noreferrer">Start on WhatsApp</a>
+              <a class="btn btn-secondary" href="mailto:vertixmkt.info@gmail.com">Send an email</a>
+            </div>
+          </article>
 
-            <!-- Mensagem de sucesso (exibida via JS após envio) -->
-            <div class="form-success" id="form-success" aria-live="polite">
-              <div class="form-success-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+          <aside class="glass cta-side reveal">
+            <h3>Best fit clients</h3>
+            <p>Brands that already understand paid traffic and need stronger creative output, better hooks, and more test-ready video assets.</p>
+            <div class="side-stack">
+              <div class="side-line">
+                <strong>DTC brands</strong>
+                <span>Need more winning ad concepts and faster creative testing.</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.2rem; color:var(--color-white); margin-bottom:var(--space-2)">Mensagem enviada!</h3>
-              <p style="font-size:0.9rem">Recebemos seu contato e responderemos em breve. Obrigado!</p>
+              <div class="side-line">
+                <strong>Lead generation offers</strong>
+                <span>Need stronger clarity, pacing, and CTA movement from cold traffic.</span>
+              </div>
+              <div class="side-line">
+                <strong>Info and coaching brands</strong>
+                <span>Need direct-response editing with more sales intent and visual energy.</span>
+              </div>
             </div>
-
-          </div>
+          </aside>
         </div>
       </div>
     </section>
-
-    <!-- ====== SEÇÃO 14: CTA FINAL ====== -->
-    <section class="cta-final" id="cta-final" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="cta-final-inner animate" data-delay="1">
-
-          <div class="cta-glow" aria-hidden="true"></div>
-
-          <span class="section-eyebrow" style="margin-bottom: var(--space-6);">Próximo passo</span>
-
-          <h2 class="cta-title" id="cta-title">
-            Pronto para parar de<br>
-            <span class="highlight">adivinhar e começar a escalar?</span>
-          </h2>
-
-          <p class="cta-subtitle">
-            Agende uma conversa sem compromisso. Analisamos seu funil atual, identificamos os gargalos e mostramos o que pode mudar — antes de você investir um centavo.
-          </p>
-
-          <div class="cta-actions">
-            <a href="https://wa.me/message/CKWMIJ46HJJ2P1" target="_blank" rel="noopener" class="btn btn-primary btn-xl">
-              Falar com um Especialista
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <p class="cta-micro">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Resposta em até 2h · <strong style="color: var(--color-orange-400); font-weight: 700;">Diagnóstico Gratuito</strong> · Sem compromisso
-            </p>
-          </div>
-
-          <div class="cta-trust">
-            <span class="cta-trust-item">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l1.5 3.09 3.41.49-2.46 2.4.58 3.38L8 9.77l-3.03 1.59.58-3.38L3.09 5.58l3.41-.49L8 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-              +3 anos de experiência
-            </span>
-            <span class="cta-trust-sep" aria-hidden="true">·</span>
-            <span class="cta-trust-item">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.333 4L6 11.333 2.667 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Garantia de 30 dias
-            </span>
-            <span class="cta-trust-sep" aria-hidden="true">·</span>
-            <span class="cta-trust-item">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l1.5 3.09 3.41.49-2.46 2.4.58 3.38L8 9.77l-3.03 1.59.58-3.38L3.09 5.58l3.41-.49L8 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-              R$ 600k+ gerenciados
-            </span>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ====== FOOTER ====== -->
-    <footer class="footer" role="contentinfo">
-      <div class="container">
-        <div class="footer-inner">
-          <a href="#hero" class="logo footer-logo" aria-label="Vertix — voltar ao topo">
-            <img src="logo.png" alt="Vertix" width="120" height="29">
-          </a>
-          <p class="footer-copy">
-            © 2025 Vertix. Todos os direitos reservados.<br>
-            <a href="mailto:vertixmkt.info@gmail.com" style="color:var(--color-text-faint); text-decoration:none; transition: color 150ms ease;" onmouseover="this.style.color='var(--color-orange-400)'" onmouseout="this.style.color='var(--color-text-faint)'">vertixmkt.info@gmail.com</a>
-          </p>
-          <nav class="footer-nav" aria-label="Links rápidos do rodapé">
-            <a href="#depoimentos">Depoimentos</a>
-            <a href="#faq">FAQ</a>
-            <a href="#contato">Contato</a>
-          </nav>
-        </div>
-      </div>
-    </footer>
-
   </main>
 
-  <!-- ====== SCRIPTS ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-shell">
+        <p>&copy; <span id="year">2026</span> Vertix</p>
+        <div class="footer-links">
+          <a href="#offer">Offer</a>
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+          <a href="privacy.html">Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
   <script>
-    // Header scroll — adiciona .scrolled quando sai do hero
-    const header = document.querySelector('.header');
-    const heroEl = document.querySelector('.hero');
-    if (header && heroEl) {
-      new IntersectionObserver(
-        ([e]) => header.classList.toggle('scrolled', !e.isIntersecting),
-        { threshold: 0.1 }
-      ).observe(heroEl);
-    }
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Parallax + blur progressivo na hero
-    (function() {
-      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const heroBg = document.querySelector('.hero-bg-img');
-      if (!heroBg || prefersReduced) return;
+    const reveals = document.querySelectorAll(".reveal");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-      const FACTOR   = 0.2;  // parallax: 20% da velocidade do scroll
-      const MAX_BLUR = 12;   // blur máximo em px (atingido no final da hero)
-      let rafId = null;
-
-      function applyParallax() {
-        const scrollY     = window.scrollY;
-        const heroHeight  = heroEl ? heroEl.offsetHeight : window.innerHeight;
-
-        if (scrollY <= heroHeight + 100) {
-          // Progresso de 0 (topo) a 1 (base da hero)
-          const progress = Math.min(scrollY / heroHeight, 1);
-          const blur     = progress * MAX_BLUR;
-
-          heroBg.style.transform = `translateY(${scrollY * FACTOR}px)`;
-          heroBg.style.filter    = `blur(${blur.toFixed(2)}px)`;
-        }
-        rafId = null;
-      }
-
-      window.addEventListener('scroll', function() {
-        if (!rafId) rafId = requestAnimationFrame(applyParallax);
-      }, { passive: true });
-    })();
-
-    // Animate on scroll (com blur — Luminous style)
-    const animObs = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            animObs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-    document.querySelectorAll('.animate, .animate-fade').forEach((el) => animObs.observe(el));
-
-    // Carousel dots
-    const carousel = document.getElementById('servicesCarousel');
-    const dots = document.querySelectorAll('.services-dot');
-
-    if (carousel && dots.length) {
-      // Dot click → scroll to card
-      dots.forEach((dot) => {
-        dot.addEventListener('click', () => {
-          const idx = parseInt(dot.dataset.index, 10);
-          const cards = carousel.querySelectorAll('.service-card');
-          if (cards[idx]) {
-            carousel.scrollTo({ left: cards[idx].offsetLeft - 24, behavior: 'smooth' });
-          }
-        });
-      });
-
-      // Scroll → update active dot
-      let scrollTimer;
-      carousel.addEventListener('scroll', () => {
-        clearTimeout(scrollTimer);
-        scrollTimer = setTimeout(() => {
-          const cards = carousel.querySelectorAll('.service-card');
-          let closestIdx = 0;
-          let minDist = Infinity;
-          cards.forEach((card, i) => {
-            const dist = Math.abs(card.offsetLeft - carousel.scrollLeft - 24);
-            if (dist < minDist) { minDist = dist; closestIdx = i; }
+    if (!reduceMotion && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
           });
-          dots.forEach((d, i) => d.classList.toggle('active', i === closestIdx));
-        }, 50);
-      });
-    }
-    // Formulário de contato — Formspree async submit
-    const contactForm = document.getElementById('contact-form');
-    if (contactForm) {
-      contactForm.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const btn = contactForm.querySelector('[type="submit"]');
-        btn.disabled = true;
-        btn.textContent = 'Enviando…';
-
-        try {
-          const res = await fetch(contactForm.action, {
-            method: 'POST',
-            body: new FormData(contactForm),
-            headers: { 'Accept': 'application/json' }
-          });
-          if (res.ok) {
-            document.getElementById('form-fields').style.display = 'none';
-            document.getElementById('form-success').style.display = 'block';
-          } else {
-            btn.disabled = false;
-            btn.textContent = 'Tentar novamente';
-            alert('Ocorreu um erro. Por favor, tente novamente.');
-          }
-        } catch {
-          btn.disabled = false;
-          btn.textContent = 'Tentar novamente';
-          alert('Sem conexão. Por favor, tente novamente.');
+        },
+        {
+          threshold: 0.15,
+          rootMargin: "0px 0px -40px 0px"
         }
-      });
+      );
+
+      reveals.forEach((element) => observer.observe(element));
+    } else {
+      reveals.forEach((element) => element.classList.add("is-visible"));
     }
   </script>
-
 </body>
 </html>
